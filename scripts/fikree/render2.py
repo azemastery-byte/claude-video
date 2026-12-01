@@ -28,6 +28,7 @@ def styl(txt):
         if ch == '*': out += (WHT if on else YEL); on = not on
         else: out += ch
     return out
+XF = spec.get('xfade', 0.0)
 ev = []; off = 0
 for b, ws in zip(blocks, WB):
     caps = b['captions']; n = sum(c[1] for c in caps)
@@ -38,9 +39,9 @@ for b, ws in zip(blocks, WB):
     ch[0][1] = off
     dur = b['out'] - b['in']
     for j, (txt, s, e) in enumerate(ch):
-        end = ch[j+1][1] if j+1 < len(ch) else off + dur
+        end = ch[j+1][1] if j+1 < len(ch) else off + dur - (XF if b is not blocks[-1] else 0)
         ev.append((s, end, txt))
-    off += dur
+    off += dur - XF
 hl = spec.get('headline')
 ass = """[Script Info]
 ScriptType: v4.00+
@@ -77,7 +78,15 @@ for i, b in enumerate(blocks):
     fc.append(f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=duration={d:.3f},asetpts=PTS-STARTPTS,"
               f"afade=t=in:d=0.03,afade=t=out:st={d-0.04:.3f}:d=0.04[a{i}]")
 n = len(blocks)
-fc.append(''.join(f'[v{i}][a{i}]' for i in range(n)) + f'concat=n={n}:v=1:a=1[vc][ac]')
+if XF > 0 and n > 1:
+    durs = [b['out'] - b['in'] for b in blocks]; vp, ap, acc = 'v0', 'a0', durs[0]
+    for i in range(1, n):
+        vo, ao = ('vc', 'ac') if i == n-1 else (f'vx{i}', f'ax{i}')
+        fc.append(f"[{vp}][v{i}]xfade=transition=fade:duration={XF}:offset={acc-XF:.3f}[{vo}]")
+        fc.append(f"[{ap}][a{i}]acrossfade=d={XF}:c1=tri:c2=tri[{ao}]")
+        vp, ap, acc = vo, ao, acc + durs[i] - XF
+else:
+    fc.append(''.join(f'[v{i}][a{i}]' for i in range(n)) + f'concat=n={n}:v=1:a=1[vc][ac]')
 fc.append(f"[vc]ass={D}/c{cid}.ass:fontsdir={FONTS},format=yuv420p[vo]")
 fc.append("[ac]highpass=f=75,afftdn=nf=-28:nr=8,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=2[ao]")
 tmp = f'{D}/c{cid}_tmp.mov'
@@ -90,4 +99,4 @@ ln = (f"loudnorm=I=-14:TP=-1.5:LRA=9:measured_I={m['input_i']}:measured_TP={m['i
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-af', ln + ',aresample=48000', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k',
                 '-movflags', '+faststart', f'{D}/{outname}'], check=True)
 os.remove(tmp)
-print('OK', outname, f'{off:.2f}s', len(ev), 'captions')
+print('OK', outname, f'{off+XF:.2f}s', len(ev), 'captions')

@@ -1,0 +1,349 @@
+{
+ "xfade": 0.25,
+ "blocks": [
+  {
+   "in": 704.48,
+   "out": 737.68,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     567,
+     1008,
+     77,
+     272
+    ],
+    "zoom_to": 1.08,
+    "ax": 0.5,
+    "ay": 0.2
+   },
+   "captions": [
+    [
+     "Ni, yang kita",
+     3
+    ],
+    [
+     "dah pakai *foundation*",
+     3
+    ],
+    [
+     "tadi. Okay,",
+     2
+    ],
+    [
+     "*kod 02*.",
+     2
+    ],
+    [
+     "Kalau lah kan,",
+     3
+    ],
+    [
+     "sekarang kan",
+     2
+    ],
+    [
+     "*musim hujan*.",
+     2
+    ],
+    [
+     "Okay, foundation ni",
+     3
+    ],
+    [
+     "*tak akan dikacau*",
+     3
+    ],
+    [
+     "langsung base dia.",
+     3
+    ],
+    [
+     "Okay.",
+     1
+    ],
+    [
+     "Banyak sangat tu.",
+     3
+    ],
+    [
+     "Yelah, *hujan lebat*.",
+     3
+    ],
+    [
+     "Oh, *hujan lebat*.",
+     3
+    ],
+    [
+     "Hujan lebat.",
+     2
+    ],
+    [
+     "Ni hujan lebat ni.",
+     4
+    ],
+    [
+     "So, jadinya,",
+     2
+    ],
+    [
+     "akak punya foundation",
+     3
+    ],
+    [
+     "akan *kekal* sahaja",
+     3
+    ],
+    [
+     "dekat muka.",
+     2
+    ],
+    [
+     "*Tak akan hilang*.",
+     3
+    ],
+    [
+     "Okay. So, akak just",
+     4
+    ],
+    [
+     "tinggal ambil *tisu*",
+     3
+    ],
+    [
+     "dan akak dab je.",
+     4
+    ],
+    [
+     "Tak akan ada",
+     3
+    ],
+    [
+     "dekat kita punya",
+     3
+    ],
+    [
+     "tisu.",
+     1
+    ],
+    [
+     "*Foundation masih ada*",
+     3
+    ],
+    [
+     "dekat sini.",
+     2
+    ],
+    [
+     "*Tak bercapuk*.",
+     2
+    ],
+    [
+     "*Tak bercapuk*.",
+     2
+    ],
+    [
+     "*Memang tak bercapuk!*",
+     3
+    ]
+   ]
+  },
+  {
+   "in": 748.82,
+   "out": 760.6,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     567,
+     1008,
+     77,
+     272
+    ],
+    "zoom_to": 1.05,
+    "ax": 0.5,
+    "ay": 0.2
+   },
+   "captions": [
+    [
+     "Ini adalah",
+     2
+    ],
+    [
+     "*kod 02* tadi.",
+     3
+    ],
+    [
+     "Ini *brand X*.",
+     3
+    ],
+    [
+     "Untuk brand X,",
+     3
+    ],
+    [
+     "dia adalah",
+     2
+    ],
+    [
+     "*liquid foundation*.",
+     2
+    ],
+    [
+     "Kita bukanlah nak",
+     3
+    ],
+    [
+     "buruk-burukkan",
+     2
+    ],
+    [
+     "mana-mana brand.",
+     3
+    ],
+    [
+     "Tapi ini kita nak",
+     4
+    ],
+    [
+     "buat *comparison*",
+     2
+    ],
+    [
+     "sahaja.",
+     1
+    ]
+   ]
+  },
+  {
+   "in": 775.42,
+   "out": 793.6,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     567,
+     1008,
+     77,
+     272
+    ],
+    "zoom_to": 1.06,
+    "ax": 0.5,
+    "ay": 0.3
+   },
+   "captions": [
+    [
+     "*Hujan, hujan*,",
+     2
+    ],
+    [
+     "ni hujan.",
+     2
+    ],
+    [
+     "Macam mana",
+     2
+    ],
+    [
+     "kita spray tadi,",
+     3
+    ],
+    [
+     "macam itulah",
+     2
+    ],
+    [
+     "kita spray.",
+     2
+    ],
+    [
+     "Hujan.",
+     1
+    ],
+    [
+     "Ya Allah,",
+     2
+    ],
+    [
+     "*hujan-hujan*.",
+     2
+    ],
+    [
+     "Dah hujan-hujan,",
+     3
+    ],
+    [
+     "kita ambil *tisu*.",
+     3
+    ],
+    [
+     "Ambil tisu",
+     2
+    ],
+    [
+     "kita nak *lap*.",
+     3
+    ],
+    [
+     "Sekali kita lap.",
+     3
+    ],
+    [
+     "*Ya Allah.*",
+     2
+    ],
+    [
+     "*Masya Allah!*",
+     2
+    ]
+   ]
+  },
+  {
+   "in": 830.84,
+   "out": 839.3,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     567,
+     1008,
+     77,
+     272
+    ],
+    "zoom_to": 1.05,
+    "ax": 0.5,
+    "ay": 0.2
+   },
+   "captions": [
+    [
+     "So, ini selepas",
+     3
+    ],
+    [
+     "kita dah *berhujan*,",
+     3
+    ],
+    [
+     "*berpanas*,",
+     1
+    ],
+    [
+     "foundation kita",
+     2
+    ],
+    [
+     "*masih intact*.",
+     2
+    ],
+    [
+     "Kalau *brand X*",
+     3
+    ],
+    [
+     "dah *bercapuk-capuk*",
+     3
+    ],
+    [
+     "dah.",
+     1
+    ]
+   ]
+  }
+ ]
+}
