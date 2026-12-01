@@ -1,0 +1,78 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins,82,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,3.6,1.4,2,40,40,500,1
+Style: Head,Poppins,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,4.2,1.6,8,60,60,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.74,Cap,,0,0,0,,Saya nak tanya,
+Dialogue: 0,0:00:00.74,0:00:02.22,Cap,,0,0,0,,apa yang kita takut
+Dialogue: 0,0:00:02.22,0:00:03.28,Cap,,0,0,0,,kalau kena {\c&H00E1FF&}matahari?{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.28,0:00:04.72,Cap,,0,0,0,,Kita punya kulit ni
+Dialogue: 0,0:00:04.72,0:00:05.70,Cap,,0,0,0,,boleh orang kata
+Dialogue: 0,0:00:05.70,0:00:06.62,Cap,,0,0,0,,boleh {\c&H00E1FF&}sunburn{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.62,0:00:07.84,Cap,,0,0,0,,ataupun yang paling
+Dialogue: 0,0:00:07.84,0:00:08.66,Cap,,0,0,0,,tak best sekali,
+Dialogue: 0,0:00:08.66,0:00:09.98,Cap,,0,0,0,,boleh naik {\c&H00E1FF&}jeragat{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.98,0:00:11.28,Cap,,0,0,0,,Jadi, sebab itulah
+Dialogue: 0,0:00:11.28,0:00:12.08,Cap,,0,0,0,,foundation ni
+Dialogue: 0,0:00:12.08,0:00:13.00,Cap,,0,0,0,,{\c&H00E1FF&}protect{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.00,0:00:14.32,Cap,,0,0,0,,Tapi nak cari {\c&H00E1FF&}susah{\c&HFFFFFF&},
+Dialogue: 0,0:00:14.32,0:00:14.72,Cap,,0,0,0,,betul tak?
+Dialogue: 0,0:00:14.72,0:00:15.16,Cap,,0,0,0,,Saya nak tanya
+Dialogue: 0,0:00:15.16,0:00:15.88,Cap,,0,0,0,,soalan, betul tak?
+Dialogue: 0,0:00:15.88,0:00:16.96,Cap,,0,0,0,,Nak cari foundation
+Dialogue: 0,0:00:16.96,0:00:17.80,Cap,,0,0,0,,yang betul-betul
+Dialogue: 0,0:00:17.80,0:00:18.42,Cap,,0,0,0,,kena dengan kulit
+Dialogue: 0,0:00:18.42,0:00:18.88,Cap,,0,0,0,,{\c&H00E1FF&}susah{\c&HFFFFFF&},
+Dialogue: 0,0:00:18.88,0:00:20.04,Cap,,0,0,0,,lepas tu {\c&H00E1FF&}mahal{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.04,0:00:21.76,Cap,,0,0,0,,sangat-sangat brand.
+Dialogue: 0,0:00:21.76,0:00:24.14,Cap,,0,0,0,,Kak, kenapa perlu
+Dialogue: 0,0:00:24.14,0:00:24.94,Cap,,0,0,0,,{\c&H00E1FF&}bayar lebih{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.94,0:00:26.32,Cap,,0,0,0,,sedangkan anda
+Dialogue: 0,0:00:26.32,0:00:26.86,Cap,,0,0,0,,boleh dapat
+Dialogue: 0,0:00:26.86,0:00:28.22,Cap,,0,0,0,,{\c&H00E1FF&}kualiti yang sama{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.22,0:00:29.54,Cap,,0,0,0,,dengan brand yang
+Dialogue: 0,0:00:29.54,0:00:30.54,Cap,,0,0,0,,dekat {\c&H00E1FF&}luar sana?{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.54,0:00:31.50,Cap,,0,0,0,,Kadang-kadang,
+Dialogue: 0,0:00:31.50,0:00:31.90,Cap,,0,0,0,,kak, kak,
+Dialogue: 0,0:00:31.90,0:00:32.58,Cap,,0,0,0,,{\c&H00E1FF&}jangan terkejut{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.58,0:00:33.78,Cap,,0,0,0,,Brand yang dekat
+Dialogue: 0,0:00:33.78,0:00:34.52,Cap,,0,0,0,,luar sana tu,
+Dialogue: 0,0:00:34.52,0:00:35.56,Cap,,0,0,0,,yang betul-betul
+Dialogue: 0,0:00:35.56,0:00:37.12,Cap,,0,0,0,,{\c&H00E1FF&}luar negara{\c&HFFFFFF&} ni,
+Dialogue: 0,0:00:37.12,0:00:38.10,Cap,,0,0,0,,saya nak beritahu.
+Dialogue: 0,0:00:38.10,0:00:39.56,Cap,,0,0,0,,Kak, mahu tak kalau
+Dialogue: 0,0:00:39.56,0:00:40.94,Cap,,0,0,0,,{\c&H00E1FF&}Zafesha{\c&HFFFFFF&} ni kita bagi
+Dialogue: 0,0:00:40.94,0:00:41.58,Cap,,0,0,0,,nama Zafesha,
+Dialogue: 0,0:00:41.58,0:00:42.08,Cap,,0,0,0,,nama {\c&H00E1FF&}Malaysia{\c&HFFFFFF&},
+Dialogue: 0,0:00:42.08,0:00:43.16,Cap,,0,0,0,,nak bandingkan
+Dialogue: 0,0:00:43.16,0:00:43.76,Cap,,0,0,0,,dengan kita
+Dialogue: 0,0:00:43.76,0:00:44.52,Cap,,0,0,0,,punya apa,
+Dialogue: 0,0:00:44.52,0:00:45.36,Cap,,0,0,0,,{\c&H00E1FF&}international brand{\c&HFFFFFF&}
+Dialogue: 0,0:00:45.36,0:00:45.86,Cap,,0,0,0,,apa semua?
+Dialogue: 0,0:00:45.86,0:00:47.26,Cap,,0,0,0,,Ni saya nak beritahu:
+Dialogue: 0,0:00:47.26,0:00:48.68,Cap,,0,0,0,,{\c&H00E1FF&}KILANG SAMA!{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.68,0:00:49.56,Cap,,0,0,0,,Kak, bayar sana
+Dialogue: 0,0:00:49.56,0:00:50.96,Cap,,0,0,0,,harga sampai-sampai
+Dialogue: 0,0:00:50.96,0:00:51.44,Cap,,0,0,0,,{\c&H00E1FF&}mahal{\c&HFFFFFF&}
+Dialogue: 0,0:00:51.44,0:00:52.20,Cap,,0,0,0,,Dengan kita
+Dialogue: 0,0:00:52.20,0:00:52.82,Cap,,0,0,0,,harga {\c&H00E1FF&}murah{\c&HFFFFFF&}
+Dialogue: 0,0:00:52.82,0:00:53.46,Cap,,0,0,0,,Kita bukan
+Dialogue: 0,0:00:53.46,0:00:54.18,Cap,,0,0,0,,nak berniaga
+Dialogue: 0,0:00:54.18,0:00:55.18,Cap,,0,0,0,,sebagai nak berniaga.
+Dialogue: 0,0:00:55.18,0:00:56.38,Cap,,0,0,0,,Kita nak beritahu
+Dialogue: 0,0:00:56.38,0:00:56.86,Cap,,0,0,0,,sekarang ni,
+Dialogue: 0,0:00:56.86,0:00:58.28,Cap,,0,0,0,,kita nak {\c&H00E1FF&}settlekan{\c&HFFFFFF&}
+Dialogue: 0,0:00:58.28,0:00:58.66,Cap,,0,0,0,,{\c&H00E1FF&}masalah{\c&HFFFFFF&}
+Dialogue: 0,0:00:58.66,0:00:59.34,Cap,,0,0,0,,dan nak {\c&H00E1FF&}jimatkan{\c&HFFFFFF&}
+Dialogue: 0,0:00:59.34,0:01:00.74,Cap,,0,0,0,,semua orang punya
+Dialogue: 0,0:01:00.74,0:01:01.60,Cap,,0,0,0,,{\c&H00E1FF&}duit poket{\c&HFFFFFF&}.
+Dialogue: 0,0:01:01.60,0:01:02.65,Cap,,0,0,0,,Itu cerita dia.
