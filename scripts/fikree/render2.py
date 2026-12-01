@@ -42,6 +42,8 @@ for b, ws in zip(blocks, WB):
         end = ch[j+1][1] if j+1 < len(ch) else off + dur - (XF if b is not blocks[-1] else 0)
         ev.append((s, end, txt))
     off += dur - XF
+if spec.get('outro_hold') and ev:
+    ev[-1] = (ev[-1][0], ev[-1][1] + spec['outro_hold'], ev[-1][2])
 hl = spec.get('headline')
 ass = """[Script Info]
 ScriptType: v4.00+
@@ -87,8 +89,16 @@ if XF > 0 and n > 1:
         vp, ap, acc = vo, ao, acc + durs[i] - XF
 else:
     fc.append(''.join(f'[v{i}][a{i}]' for i in range(n)) + f'concat=n={n}:v=1:a=1[vc][ac]')
-fc.append(f"[vc]ass={D}/c{cid}.ass:fontsdir={FONTS},format=yuv420p[vo]")
-fc.append("[ac]highpass=f=75,afftdn=nf=-28:nr=8,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=2[ao]")
+HOLD = spec.get('outro_hold', 0.0)
+if HOLD > 0:
+    T = off + XF + HOLD
+    fc.append(f"[vc]tpad=stop_mode=clone:stop_duration={HOLD},fade=t=out:st={T-HOLD*0.8:.3f}:d={HOLD*0.8:.3f}[vh]")
+    fc.append(f"[ac]apad=pad_dur={HOLD}[ah]")
+    vsrc, asrc = 'vh', 'ah'
+else:
+    vsrc, asrc = 'vc', 'ac'
+fc.append(f"[{vsrc}]ass={D}/c{cid}.ass:fontsdir={FONTS},format=yuv420p[vo]")
+fc.append(f"[{asrc}]highpass=f=75,afftdn=nf=-28:nr=8,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=2[ao]")
 tmp = f'{D}/c{cid}_tmp.mov'
 subprocess.run(args + ['-filter_complex', ';'.join(fc), '-map', '[vo]', '-map', '[ao]', '-c:v', 'libx264', '-preset', 'slow', '-crf', '17',
                '-profile:v', 'high', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-c:a', 'pcm_s16le', tmp], check=True)

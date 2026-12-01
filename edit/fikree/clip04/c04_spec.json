@@ -69,7 +69,7 @@
   },
   {
    "in": 4595.95,
-   "out": 4619.0,
+   "out": 4607.72,
    "frame": {
     "mode": "push",
     "crop": [
@@ -78,7 +78,7 @@
      77,
      272
     ],
-    "zoom_to": 1.07,
+    "zoom_to": 1.05,
     "ax": 0.5,
     "ay": 0.15
    },
@@ -137,58 +137,6 @@
     ],
     [
      "*Kena urut sikit*.",
-     3
-    ],
-    [
-     "Dekat celah-celah",
-     3
-    ],
-    [
-     "*tepi hidung* tu,",
-     3
-    ],
-    [
-     "Chef?",
-     1
-    ],
-    [
-     "Kena urut ni",
-     3
-    ],
-    [
-     "untuk, satu,",
-     2
-    ],
-    [
-     "kita punya",
-     2
-    ],
-    [
-     "*sendi-sendi*,",
-     2
-    ],
-    [
-     "*saraf-saraf* kita",
-     3
-    ],
-    [
-     "berjalan elok.",
-     2
-    ],
-    [
-     "Dia punya *oksigen*",
-     3
-    ],
-    [
-     "dia bagus.",
-     2
-    ],
-    [
-     "Lepas tu,",
-     2
-    ],
-    [
-     "tolak kat bawah.",
      3
     ]
    ]
@@ -388,6 +336,81 @@
      3
     ]
    ]
+  },
+  {
+   "in": 4770.2,
+   "out": 4782.93,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     567,
+     1008,
+     77,
+     272
+    ],
+    "zoom_to": 1.06,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Saya paling susah",
+     3
+    ],
+    [
+     "*pencuci muka*,",
+     2
+    ],
+    [
+     "saya paling susah",
+     3
+    ],
+    [
+     "sebab pencuci muka",
+     3
+    ],
+    [
+     "yang selalu",
+     2
+    ],
+    [
+     "saya pakai",
+     2
+    ],
+    [
+     "*pedih mata*.",
+     2
+    ],
+    [
+     "Yang ni",
+     2
+    ],
+    [
+     "*tak pedih mata*",
+     3
+    ],
+    [
+     "*langsung*.",
+     1
+    ],
+    [
+     "Itu yang point",
+     3
+    ],
+    [
+     "yang paling saya",
+     3
+    ],
+    [
+     "nak beritahu,",
+     2
+    ],
+    [
+     "*yang paling penting*.",
+     3
+    ]
+   ]
   }
- ]
+ ],
+ "outro_hold": 0.7
 }
