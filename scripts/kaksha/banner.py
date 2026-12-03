@@ -17,10 +17,10 @@ def fs(t):
     return s
 s=min(fs(l) for l in lines); f=XB(s)
 th=62+ (len(lines))*(s+8) + 30   # tag + gap + lines
-y=max(110,(PH-th)/2+20)
+y=max(56,(PH-th)/2+10)
 if TAG:
     ft=B(34); w=d.textlength(TAG,font=ft); pw=w+56
-    d.rounded_rectangle(((W-pw)/2,y,(W+pw)/2,y+62),radius=31,fill=YEL); d.text(((W-w)/2,y+9),TAG,font=ft,fill=NAVY); y+=100
+    d.rounded_rectangle(((W-pw)/2,y,(W+pw)/2,y+62),radius=31,fill=YEL); d.text(((W-w)/2,y+9),TAG,font=ft,fill=NAVY); y+=88
 for l,c in zip(lines,[WHITE,YEL] if len(lines)==2 else [YEL]):
     w=d.textlength(l,font=f); d.text(((W-w)/2,y),l,font=f,fill=c); y+=s+8
 img.save(out)

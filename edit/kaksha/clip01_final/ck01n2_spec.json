@@ -1,0 +1,348 @@
+{
+ "xfade": 0.25,
+ "outro_hold": 0.7,
+ "blocks": [
+  {
+   "in": 652.54,
+   "out": 658.46,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Ada yang tanya KS,",
+     5
+    ],
+    [
+     "macam mana nak pakai",
+     4
+    ],
+    [
+     "*foundation*?",
+     1
+    ],
+    [
+     "*Tak reti*,",
+     2
+    ],
+    [
+     "nak pakai foundation ni,",
+     4
+    ],
+    [
+     "dah lama",
+     2
+    ],
+    [
+     "*tak pakai bedak*.",
+     3
+    ]
+   ]
+  },
+  {
+   "in": 661.4,
+   "out": 669.96,
+   "frame": {
+    "mode": "static",
+    "crop": [
+     666,
+     1184,
+     27,
+     40
+    ]
+   },
+   "captions": [
+    [
+     "KS memang buat untuk",
+     4
+    ],
+    [
+     "yang *mudah-mudah*,",
+     3
+    ],
+    [
+     "yang *simple-simple*.",
+     3
+    ],
+    [
+     "Kan, KS tak nak",
+     4
+    ],
+    [
+     "susah-susah,",
+     2
+    ],
+    [
+     "sebab KS sendiri",
+     3
+    ],
+    [
+     "*tak suka complicated*.",
+     3
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 674.04,
+   "out": 677.64,
+   "frame": {
+    "mode": "static",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ]
+   },
+   "captions": [
+    [
+     "Tekstur dia pun *ringan*,",
+     4
+    ],
+    [
+     "*halus*, *senang di blend*.",
+     4
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 687.7,
+   "out": 693.38,
+   "frame": {
+    "mode": "static",
+    "crop": [
+     666,
+     1184,
+     27,
+     40
+    ]
+   },
+   "captions": [
+    [
+     "Ini KS *pakai foundation*,",
+     4
+    ],
+    [
+     "ini KS *tak pakai*",
+     4
+    ],
+    [
+     "foundation.",
+     1
+    ],
+    [
+     "Okay, dia *sesimple ni*.",
+     4
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 706.87,
+   "out": 712.26,
+   "frame": {
+    "mode": "static",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ]
+   },
+   "captions": [
+    [
+     "*Just apply je*.",
+     3
+    ],
+    [
+     "Nampak, ratakan lah,",
+     3
+    ],
+    [
+     "macam tu.",
+     2
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 716.84,
+   "out": 718.3,
+   "frame": {
+    "mode": "static",
+    "crop": [
+     666,
+     1184,
+     27,
+     40
+    ]
+   },
+   "captions": [
+    [
+     "Dia terus *auto glow*.",
+     4
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 721.09,
+   "out": 723.47,
+   "frame": {
+    "mode": "static",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ]
+   },
+   "captions": [
+    [
+     "*Finishing* tu",
+     2
+    ],
+    [
+     "*tak nampak macam*",
+     3
+    ],
+    [
+     "*pakai apa-apa pun*.",
+     4
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 736.09,
+   "out": 737.93,
+   "frame": {
+    "mode": "static",
+    "crop": [
+     666,
+     1184,
+     27,
+     40
+    ]
+   },
+   "captions": [
+    [
+     "Okay, KS memang suka",
+     4
+    ],
+    [
+     "pakai *blusher*.",
+     2
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 741.69,
+   "out": 744.95,
+   "frame": {
+    "mode": "static",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ]
+   },
+   "captions": [
+    [
+     "Okay, terus je apply,",
+     4
+    ],
+    [
+     "macam tu.",
+     2
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 749.36,
+   "out": 754.3,
+   "frame": {
+    "mode": "static",
+    "crop": [
+     666,
+     1184,
+     27,
+     40
+    ]
+   },
+   "captions": [
+    [
+     "Barulah muka kita",
+     3
+    ],
+    [
+     "*nampak berseri*.",
+     2
+    ],
+    [
+     "Lepas tu terus je lah",
+     5
+    ],
+    [
+     "pakai *lipstick*.",
+     2
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 935.44,
+   "out": 941.93,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ],
+    "zoom_to": 1.04,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "*Siap!*",
+     1
+    ],
+    [
+     "*Tak sampai 3 minit*,",
+     4
+    ],
+    [
+     "sayang.",
+     1
+    ],
+    [
+     "Dah tak bergaduh",
+     3
+    ],
+    [
+     "*dengan suami dah*.",
+     3
+    ]
+   ],
+   "xf": 0
+  }
+ ],
+ "overlay": "/home/user/media2/design/k01_banner_480.png"
+}
