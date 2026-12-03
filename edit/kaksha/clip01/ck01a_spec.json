@@ -1,0 +1,355 @@
+{
+ "xfade": 0.25,
+ "outro_hold": 0.7,
+ "blocks": [
+  {
+   "in": 652.54,
+   "out": 677.64,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     500,
+     888,
+     110,
+     392
+    ],
+    "zoom_to": 1.05,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Ada yang tanya KS,",
+     5
+    ],
+    [
+     "macam mana nak pakai",
+     3
+    ],
+    [
+     "*foundation*?",
+     1
+    ],
+    [
+     "*Tak reti*,",
+     2
+    ],
+    [
+     "nak pakai foundation ni,",
+     4
+    ],
+    [
+     "dah lama",
+     2
+    ],
+    [
+     "*tak pakai bedak*.",
+     3
+    ],
+    [
+     "Okay, *senang je*.",
+     3
+    ],
+    [
+     "Okay, kita pakai",
+     3
+    ],
+    [
+     "foundation ni,",
+     2
+    ],
+    [
+     "KS memang buat untuk",
+     4
+    ],
+    [
+     "yang *mudah-mudah*,",
+     3
+    ],
+    [
+     "yang *simple-simple*.",
+     3
+    ],
+    [
+     "Kan, KS tak nak",
+     4
+    ],
+    [
+     "susah-susah,",
+     2
+    ],
+    [
+     "sebab KS sendiri",
+     3
+    ],
+    [
+     "*tak suka complicated*,",
+     3
+    ],
+    [
+     "macam tu lah.",
+     3
+    ],
+    [
+     "Okay, bukan foundation ni",
+     4
+    ],
+    [
+     "saja yang *mudah*,",
+     3
+    ],
+    [
+     "tekstur dia pun *ringan*,",
+     4
+    ],
+    [
+     "*halus*, *senang di blend*.",
+     4
+    ]
+   ]
+  },
+  {
+   "in": 686.35,
+   "out": 693.38,
+   "frame": {
+    "mode": "static",
+    "crop": [
+     434,
+     772,
+     143,
+     392
+    ]
+   },
+   "captions": [
+    [
+     "Okay, nampak tak?",
+     3
+    ],
+    [
+     "Ini KS *pakai foundation*,",
+     4
+    ],
+    [
+     "ini KS *tak pakai*",
+     4
+    ],
+    [
+     "foundation.",
+     1
+    ],
+    [
+     "Okay, dia *sesimple ni*.",
+     4
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 706.87,
+   "out": 713.5,
+   "frame": {
+    "mode": "static",
+    "crop": [
+     500,
+     888,
+     110,
+     392
+    ]
+   },
+   "captions": [
+    [
+     "*Just apply je*.",
+     3
+    ],
+    [
+     "Ratakan?",
+     2
+    ],
+    [
+     "Macam tu,",
+     2
+    ],
+    [
+     "*ratakan je*.",
+     3
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 715.55,
+   "out": 723.94,
+   "frame": {
+    "mode": "static",
+    "crop": [
+     434,
+     772,
+     143,
+     392
+    ]
+   },
+   "captions": [
+    [
+     "Nampak tak?",
+     2
+    ],
+    [
+     "Dia terus *auto glow*.",
+     4
+    ],
+    [
+     "Nampak tak?",
+     2
+    ],
+    [
+     "Sangat-sangat orang kata",
+     4
+    ],
+    [
+     "*finishing* tu",
+     2
+    ],
+    [
+     "*tak nampak macam*",
+     3
+    ],
+    [
+     "*pakai apa-apa pun*.",
+     4
+    ],
+    [
+     "Nampak?",
+     1
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 736.09,
+   "out": 737.93,
+   "frame": {
+    "mode": "static",
+    "crop": [
+     500,
+     888,
+     110,
+     392
+    ]
+   },
+   "captions": [
+    [
+     "Okay, KS memang suka",
+     4
+    ],
+    [
+     "pakai *blusher*.",
+     2
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 741.69,
+   "out": 744.95,
+   "frame": {
+    "mode": "static",
+    "crop": [
+     434,
+     772,
+     143,
+     392
+    ]
+   },
+   "captions": [
+    [
+     "Okay, terus je apply,",
+     4
+    ],
+    [
+     "macam tu.",
+     2
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 747.32,
+   "out": 752.23,
+   "frame": {
+    "mode": "static",
+    "crop": [
+     500,
+     888,
+     110,
+     392
+    ]
+   },
+   "captions": [
+    [
+     "Nampak tak?",
+     2
+    ],
+    [
+     "Barulah muka kita",
+     3
+    ],
+    [
+     "*nampak berseri*.",
+     2
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 933.41,
+   "out": 941.93,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     434,
+     772,
+     143,
+     392
+    ],
+    "zoom_to": 1.04,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Okay, lepas tu",
+     3
+    ],
+    [
+     "bolehlah terus",
+     2
+    ],
+    [
+     "pakai *lipstick*.",
+     2
+    ],
+    [
+     "*Siap!*",
+     1
+    ],
+    [
+     "*Tak sampai 3 minit*,",
+     4
+    ],
+    [
+     "sayang.",
+     1
+    ],
+    [
+     "Dah tak bergaduh",
+     3
+    ],
+    [
+     "*dengan suami dah*.",
+     3
+    ]
+   ],
+   "xf": 0.25
+  }
+ ]
+}

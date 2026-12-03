@@ -1,0 +1,68 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins,82,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,3.6,1.4,2,40,40,500,1
+Style: Head,Poppins,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,4.2,1.6,8,60,60,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.64,Cap,,0,0,0,,Ada yang tanya KS,
+Dialogue: 0,0:00:01.64,0:00:02.30,Cap,,0,0,0,,macam mana nak pakai
+Dialogue: 0,0:00:02.30,0:00:02.88,Cap,,0,0,0,,{\c&H00E1FF&}foundation{\c&HFFFFFF&}?
+Dialogue: 0,0:00:02.88,0:00:03.58,Cap,,0,0,0,,{\c&H00E1FF&}Tak reti{\c&HFFFFFF&},
+Dialogue: 0,0:00:03.58,0:00:04.48,Cap,,0,0,0,,nak pakai foundation ni,
+Dialogue: 0,0:00:04.48,0:00:05.06,Cap,,0,0,0,,dah lama
+Dialogue: 0,0:00:05.06,0:00:05.82,Cap,,0,0,0,,{\c&H00E1FF&}tak pakai bedak{\c&HFFFFFF&}.
+Dialogue: 0,0:00:05.82,0:00:07.44,Cap,,0,0,0,,Okay, {\c&H00E1FF&}senang je{\c&HFFFFFF&}.
+Dialogue: 0,0:00:07.44,0:00:08.02,Cap,,0,0,0,,Okay, kita pakai
+Dialogue: 0,0:00:08.02,0:00:08.70,Cap,,0,0,0,,foundation ni,
+Dialogue: 0,0:00:08.70,0:00:10.24,Cap,,0,0,0,,KS memang buat untuk
+Dialogue: 0,0:00:10.24,0:00:11.96,Cap,,0,0,0,,yang {\c&H00E1FF&}mudah-mudah{\c&HFFFFFF&},
+Dialogue: 0,0:00:11.96,0:00:12.96,Cap,,0,0,0,,yang {\c&H00E1FF&}simple-simple{\c&HFFFFFF&}.
+Dialogue: 0,0:00:12.96,0:00:14.82,Cap,,0,0,0,,Kan, KS tak nak
+Dialogue: 0,0:00:14.82,0:00:15.32,Cap,,0,0,0,,susah-susah,
+Dialogue: 0,0:00:15.32,0:00:15.98,Cap,,0,0,0,,sebab KS sendiri
+Dialogue: 0,0:00:15.98,0:00:17.26,Cap,,0,0,0,,{\c&H00E1FF&}tak suka complicated{\c&HFFFFFF&},
+Dialogue: 0,0:00:17.26,0:00:17.98,Cap,,0,0,0,,macam tu lah.
+Dialogue: 0,0:00:17.98,0:00:20.68,Cap,,0,0,0,,Okay, bukan foundation ni
+Dialogue: 0,0:00:20.68,0:00:21.40,Cap,,0,0,0,,saja yang {\c&H00E1FF&}mudah{\c&HFFFFFF&},
+Dialogue: 0,0:00:21.40,0:00:22.88,Cap,,0,0,0,,tekstur dia pun {\c&H00E1FF&}ringan{\c&HFFFFFF&},
+Dialogue: 0,0:00:22.88,0:00:25.10,Cap,,0,0,0,,{\c&H00E1FF&}halus{\c&HFFFFFF&}, {\c&H00E1FF&}senang di blend{\c&HFFFFFF&}.
+Dialogue: 0,0:00:25.10,0:00:26.56,Cap,,0,0,0,,Okay, nampak tak?
+Dialogue: 0,0:00:26.56,0:00:28.06,Cap,,0,0,0,,Ini KS {\c&H00E1FF&}pakai foundation{\c&HFFFFFF&},
+Dialogue: 0,0:00:28.06,0:00:29.24,Cap,,0,0,0,,ini KS {\c&H00E1FF&}tak pakai{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.24,0:00:29.96,Cap,,0,0,0,,foundation.
+Dialogue: 0,0:00:29.96,0:00:32.13,Cap,,0,0,0,,Okay, dia {\c&H00E1FF&}sesimple ni{\c&HFFFFFF&}.
+Dialogue: 0,0:00:32.13,0:00:35.59,Cap,,0,0,0,,{\c&H00E1FF&}Just apply je{\c&HFFFFFF&}.
+Dialogue: 0,0:00:35.59,0:00:36.67,Cap,,0,0,0,,Ratakan?
+Dialogue: 0,0:00:36.67,0:00:37.39,Cap,,0,0,0,,Macam tu,
+Dialogue: 0,0:00:37.39,0:00:38.76,Cap,,0,0,0,,{\c&H00E1FF&}ratakan je{\c&HFFFFFF&}.
+Dialogue: 0,0:00:38.76,0:00:39.86,Cap,,0,0,0,,Nampak tak?
+Dialogue: 0,0:00:39.86,0:00:42.14,Cap,,0,0,0,,Dia terus {\c&H00E1FF&}auto glow{\c&HFFFFFF&}.
+Dialogue: 0,0:00:42.14,0:00:43.04,Cap,,0,0,0,,Nampak tak?
+Dialogue: 0,0:00:43.04,0:00:44.30,Cap,,0,0,0,,Sangat-sangat orang kata
+Dialogue: 0,0:00:44.30,0:00:44.98,Cap,,0,0,0,,{\c&H00E1FF&}finishing{\c&HFFFFFF&} tu
+Dialogue: 0,0:00:44.98,0:00:45.54,Cap,,0,0,0,,{\c&H00E1FF&}tak nampak macam{\c&HFFFFFF&}
+Dialogue: 0,0:00:45.54,0:00:46.58,Cap,,0,0,0,,{\c&H00E1FF&}pakai apa-apa pun{\c&HFFFFFF&}.
+Dialogue: 0,0:00:46.58,0:00:47.15,Cap,,0,0,0,,Nampak?
+Dialogue: 0,0:00:47.15,0:00:48.37,Cap,,0,0,0,,Okay, KS memang suka
+Dialogue: 0,0:00:48.37,0:00:48.99,Cap,,0,0,0,,pakai {\c&H00E1FF&}blusher{\c&HFFFFFF&}.
+Dialogue: 0,0:00:48.99,0:00:50.49,Cap,,0,0,0,,Okay, terus je apply,
+Dialogue: 0,0:00:50.49,0:00:52.25,Cap,,0,0,0,,macam tu.
+Dialogue: 0,0:00:52.25,0:00:54.33,Cap,,0,0,0,,Nampak tak?
+Dialogue: 0,0:00:54.33,0:00:55.37,Cap,,0,0,0,,Barulah muka kita
+Dialogue: 0,0:00:55.37,0:00:56.91,Cap,,0,0,0,,{\c&H00E1FF&}nampak berseri{\c&HFFFFFF&}.
+Dialogue: 0,0:00:56.91,0:00:57.85,Cap,,0,0,0,,Okay, lepas tu
+Dialogue: 0,0:00:57.85,0:00:58.39,Cap,,0,0,0,,bolehlah terus
+Dialogue: 0,0:00:58.39,0:00:59.23,Cap,,0,0,0,,pakai {\c&H00E1FF&}lipstick{\c&HFFFFFF&}.
+Dialogue: 0,0:00:59.23,0:01:00.27,Cap,,0,0,0,,{\c&H00E1FF&}Siap!{\c&HFFFFFF&}
+Dialogue: 0,0:01:00.27,0:01:01.85,Cap,,0,0,0,,{\c&H00E1FF&}Tak sampai 3 minit{\c&HFFFFFF&},
+Dialogue: 0,0:01:01.85,0:01:03.15,Cap,,0,0,0,,sayang.
+Dialogue: 0,0:01:03.15,0:01:04.47,Cap,,0,0,0,,Dah tak bergaduh
+Dialogue: 0,0:01:04.47,0:01:06.13,Cap,,0,0,0,,{\c&H00E1FF&}dengan suami dah{\c&HFFFFFF&}.
