@@ -1,0 +1,360 @@
+{
+ "xfade": 0.25,
+ "outro_hold": 0.7,
+ "blocks": [
+  {
+   "in": 4585.5,
+   "out": 4619.3,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     567,
+     1008,
+     77,
+     272
+    ],
+    "zoom_to": 1.07,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Eh, saya *tak ada*.",
+     4
+    ],
+    [
+     "Kalau setakat mereka",
+     3
+    ],
+    [
+     "macam, Chef,",
+     2
+    ],
+    [
+     "tolonglah pakai",
+     2
+    ],
+    [
+     "produk kami,",
+     2
+    ],
+    [
+     "tunjuk kat orang.",
+     3
+    ],
+    [
+     "*Tak ada*, tak ada",
+     4
+    ],
+    [
+     "masa *nak layan*.",
+     3
+    ],
+    [
+     "Saya ni,",
+     2
+    ],
+    [
+     "*orang lelaki pakai*.",
+     3
+    ],
+    [
+     "Terima kasih.",
+     2
+    ],
+    [
+     "Okey, ni orang lelaki.",
+     4
+    ],
+    [
+     "Orang lelaki",
+     2
+    ],
+    [
+     "*kena jaga muka*.",
+     3
+    ],
+    [
+     "Kena tahu",
+     2
+    ],
+    [
+     "macam mana",
+     2
+    ],
+    [
+     "nak jaga muka.",
+     3
+    ],
+    [
+     "Orang lelaki,",
+     2
+    ],
+    [
+     "kalau hampa pakai",
+     3
+    ],
+    [
+     "cuci muka,",
+     2
+    ],
+    [
+     "jangan cuci",
+     2
+    ],
+    [
+     "macam ni je.",
+     3
+    ],
+    [
+     "Hampa kena ni.",
+     3
+    ],
+    [
+     "*Kena urut sikit*.",
+     3
+    ],
+    [
+     "Dekat celah-celah",
+     3
+    ],
+    [
+     "tepi hidung tu, Chef?",
+     4
+    ],
+    [
+     "Kena urut ni",
+     3
+    ],
+    [
+     "untuk, satu,",
+     2
+    ],
+    [
+     "kita punya",
+     2
+    ],
+    [
+     "*sendi-sendi*,",
+     2
+    ],
+    [
+     "*saraf-saraf* kita",
+     3
+    ],
+    [
+     "berjalan elok.",
+     2
+    ],
+    [
+     "Dia punya *oksigen*",
+     3
+    ],
+    [
+     "dia bagus.",
+     2
+    ],
+    [
+     "Lepas tu,",
+     2
+    ],
+    [
+     "tolak kat bawah.",
+     3
+    ]
+   ]
+  },
+  {
+   "in": 4639.46,
+   "out": 4656.98,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     567,
+     1008,
+     77,
+     272
+    ],
+    "zoom_to": 1.06,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Saya nak beritahu,",
+     3
+    ],
+    [
+     "apa masalah",
+     2
+    ],
+    [
+     "*orang lelaki*",
+     2
+    ],
+    [
+     "kalau pakai",
+     2
+    ],
+    [
+     "cuci muka?",
+     2
+    ],
+    [
+     "Apa masalah",
+     2
+    ],
+    [
+     "orang lelaki?",
+     2
+    ],
+    [
+     "Masalah orang lelaki,",
+     3
+    ],
+    [
+     "bukan?",
+     1
+    ],
+    [
+     "Betul.",
+     1
+    ],
+    [
+     "Masalah orang lelaki",
+     3
+    ],
+    [
+     "kalau pakai",
+     2
+    ],
+    [
+     "cuci muka,",
+     2
+    ],
+    [
+     "kami ada masalah ni.",
+     4
+    ],
+    [
+     "Masalah...",
+     1
+    ],
+    [
+     "*PEDIH MATA*.",
+     2
+    ],
+    [
+     "Tengok mata saya,",
+     3
+    ],
+    [
+     "ada *pedih* ke?",
+     3
+    ],
+    [
+     "*Tak ada pedih*.",
+     3
+    ],
+    [
+     "Okay?",
+     1
+    ]
+   ]
+  },
+  {
+   "in": 4770.18,
+   "out": 4787.62,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     567,
+     1008,
+     77,
+     272
+    ],
+    "zoom_to": 1.06,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Saya paling susah",
+     3
+    ],
+    [
+     "*pencuci muka*,",
+     2
+    ],
+    [
+     "saya paling susah",
+     3
+    ],
+    [
+     "sebab pencuci muka",
+     3
+    ],
+    [
+     "yang selalu",
+     2
+    ],
+    [
+     "saya pakai",
+     2
+    ],
+    [
+     "*pedih mata*.",
+     2
+    ],
+    [
+     "Yang ni",
+     2
+    ],
+    [
+     "*tak pedih mata*",
+     3
+    ],
+    [
+     "*langsung*.",
+     1
+    ],
+    [
+     "Itu yang point",
+     3
+    ],
+    [
+     "yang paling saya",
+     3
+    ],
+    [
+     "nak beritahu,",
+     2
+    ],
+    [
+     "*yang paling penting*.",
+     3
+    ],
+    [
+     "Dia punya kesan,",
+     3
+    ],
+    [
+     "dia punya bagus",
+     3
+    ],
+    [
+     "tak bagus,",
+     2
+    ],
+    [
+     "anda *tak perlu*",
+     3
+    ],
+    [
+     "*risau lah*, kak.",
+     2
+    ]
+   ]
+  }
+ ]
+}

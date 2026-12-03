@@ -1,0 +1,89 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins,82,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,3.6,1.4,2,40,40,500,1
+Style: Head,Poppins,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,4.2,1.6,8,60,60,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.94,Cap,,0,0,0,,Eh, saya {\c&H00E1FF&}tak ada{\c&HFFFFFF&}.
+Dialogue: 0,0:00:00.94,0:00:02.00,Cap,,0,0,0,,Kalau setakat mereka
+Dialogue: 0,0:00:02.00,0:00:02.74,Cap,,0,0,0,,macam, Chef,
+Dialogue: 0,0:00:02.74,0:00:03.32,Cap,,0,0,0,,tolonglah pakai
+Dialogue: 0,0:00:03.32,0:00:04.02,Cap,,0,0,0,,produk kami,
+Dialogue: 0,0:00:04.02,0:00:04.54,Cap,,0,0,0,,tunjuk kat orang.
+Dialogue: 0,0:00:04.54,0:00:05.14,Cap,,0,0,0,,{\c&H00E1FF&}Tak ada{\c&HFFFFFF&}, tak ada
+Dialogue: 0,0:00:05.14,0:00:06.42,Cap,,0,0,0,,masa {\c&H00E1FF&}nak layan{\c&HFFFFFF&}.
+Dialogue: 0,0:00:06.42,0:00:07.40,Cap,,0,0,0,,Saya ni,
+Dialogue: 0,0:00:07.40,0:00:10.14,Cap,,0,0,0,,{\c&H00E1FF&}orang lelaki pakai{\c&HFFFFFF&}.
+Dialogue: 0,0:00:10.14,0:00:11.26,Cap,,0,0,0,,Terima kasih.
+Dialogue: 0,0:00:11.26,0:00:12.72,Cap,,0,0,0,,Okey, ni orang lelaki.
+Dialogue: 0,0:00:12.72,0:00:13.08,Cap,,0,0,0,,Orang lelaki
+Dialogue: 0,0:00:13.08,0:00:14.08,Cap,,0,0,0,,{\c&H00E1FF&}kena jaga muka{\c&HFFFFFF&}.
+Dialogue: 0,0:00:14.08,0:00:14.62,Cap,,0,0,0,,Kena tahu
+Dialogue: 0,0:00:14.62,0:00:15.04,Cap,,0,0,0,,macam mana
+Dialogue: 0,0:00:15.04,0:00:16.34,Cap,,0,0,0,,nak jaga muka.
+Dialogue: 0,0:00:16.34,0:00:17.26,Cap,,0,0,0,,Orang lelaki,
+Dialogue: 0,0:00:17.26,0:00:18.04,Cap,,0,0,0,,kalau hampa pakai
+Dialogue: 0,0:00:18.04,0:00:18.70,Cap,,0,0,0,,cuci muka,
+Dialogue: 0,0:00:18.70,0:00:19.40,Cap,,0,0,0,,jangan cuci
+Dialogue: 0,0:00:19.40,0:00:19.98,Cap,,0,0,0,,macam ni je.
+Dialogue: 0,0:00:19.98,0:00:20.96,Cap,,0,0,0,,Hampa kena ni.
+Dialogue: 0,0:00:20.96,0:00:22.46,Cap,,0,0,0,,{\c&H00E1FF&}Kena urut sikit{\c&HFFFFFF&}.
+Dialogue: 0,0:00:22.46,0:00:23.34,Cap,,0,0,0,,Dekat celah-celah
+Dialogue: 0,0:00:23.34,0:00:24.32,Cap,,0,0,0,,tepi hidung tu, Chef?
+Dialogue: 0,0:00:24.32,0:00:25.10,Cap,,0,0,0,,Kena urut ni
+Dialogue: 0,0:00:25.10,0:00:26.10,Cap,,0,0,0,,untuk, satu,
+Dialogue: 0,0:00:26.10,0:00:26.90,Cap,,0,0,0,,kita punya
+Dialogue: 0,0:00:26.90,0:00:27.86,Cap,,0,0,0,,{\c&H00E1FF&}sendi-sendi{\c&HFFFFFF&},
+Dialogue: 0,0:00:27.86,0:00:28.80,Cap,,0,0,0,,{\c&H00E1FF&}saraf-saraf{\c&HFFFFFF&} kita
+Dialogue: 0,0:00:28.80,0:00:30.00,Cap,,0,0,0,,berjalan elok.
+Dialogue: 0,0:00:30.00,0:00:30.80,Cap,,0,0,0,,Dia punya {\c&H00E1FF&}oksigen{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.80,0:00:31.88,Cap,,0,0,0,,dia bagus.
+Dialogue: 0,0:00:31.88,0:00:32.26,Cap,,0,0,0,,Lepas tu,
+Dialogue: 0,0:00:32.26,0:00:33.55,Cap,,0,0,0,,tolak kat bawah.
+Dialogue: 0,0:00:33.55,0:00:34.91,Cap,,0,0,0,,Saya nak beritahu,
+Dialogue: 0,0:00:34.91,0:00:35.75,Cap,,0,0,0,,apa masalah
+Dialogue: 0,0:00:35.75,0:00:36.33,Cap,,0,0,0,,{\c&H00E1FF&}orang lelaki{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.33,0:00:36.81,Cap,,0,0,0,,kalau pakai
+Dialogue: 0,0:00:36.81,0:00:37.55,Cap,,0,0,0,,cuci muka?
+Dialogue: 0,0:00:37.55,0:00:38.39,Cap,,0,0,0,,Apa masalah
+Dialogue: 0,0:00:38.39,0:00:39.03,Cap,,0,0,0,,orang lelaki?
+Dialogue: 0,0:00:39.03,0:00:40.07,Cap,,0,0,0,,Masalah orang lelaki,
+Dialogue: 0,0:00:40.07,0:00:40.57,Cap,,0,0,0,,bukan?
+Dialogue: 0,0:00:40.57,0:00:41.17,Cap,,0,0,0,,Betul.
+Dialogue: 0,0:00:41.17,0:00:41.99,Cap,,0,0,0,,Masalah orang lelaki
+Dialogue: 0,0:00:41.99,0:00:42.39,Cap,,0,0,0,,kalau pakai
+Dialogue: 0,0:00:42.39,0:00:43.09,Cap,,0,0,0,,cuci muka,
+Dialogue: 0,0:00:43.09,0:00:45.79,Cap,,0,0,0,,kami ada masalah ni.
+Dialogue: 0,0:00:45.79,0:00:46.31,Cap,,0,0,0,,Masalah...
+Dialogue: 0,0:00:46.31,0:00:47.61,Cap,,0,0,0,,{\c&H00E1FF&}PEDIH MATA{\c&HFFFFFF&}.
+Dialogue: 0,0:00:47.61,0:00:48.63,Cap,,0,0,0,,Tengok mata saya,
+Dialogue: 0,0:00:48.63,0:00:49.29,Cap,,0,0,0,,ada {\c&H00E1FF&}pedih{\c&HFFFFFF&} ke?
+Dialogue: 0,0:00:49.29,0:00:50.19,Cap,,0,0,0,,{\c&H00E1FF&}Tak ada pedih{\c&HFFFFFF&}.
+Dialogue: 0,0:00:50.19,0:00:50.82,Cap,,0,0,0,,Okay?
+Dialogue: 0,0:00:50.82,0:00:52.50,Cap,,0,0,0,,Saya paling susah
+Dialogue: 0,0:00:52.50,0:00:53.28,Cap,,0,0,0,,{\c&H00E1FF&}pencuci muka{\c&HFFFFFF&},
+Dialogue: 0,0:00:53.28,0:00:54.02,Cap,,0,0,0,,saya paling susah
+Dialogue: 0,0:00:54.02,0:00:55.66,Cap,,0,0,0,,sebab pencuci muka
+Dialogue: 0,0:00:55.66,0:00:56.48,Cap,,0,0,0,,yang selalu
+Dialogue: 0,0:00:56.48,0:00:56.82,Cap,,0,0,0,,saya pakai
+Dialogue: 0,0:00:56.82,0:00:57.82,Cap,,0,0,0,,{\c&H00E1FF&}pedih mata{\c&HFFFFFF&}.
+Dialogue: 0,0:00:57.82,0:00:58.22,Cap,,0,0,0,,Yang ni
+Dialogue: 0,0:00:58.22,0:00:59.12,Cap,,0,0,0,,{\c&H00E1FF&}tak pedih mata{\c&HFFFFFF&}
+Dialogue: 0,0:00:59.12,0:00:59.96,Cap,,0,0,0,,{\c&H00E1FF&}langsung{\c&HFFFFFF&}.
+Dialogue: 0,0:00:59.96,0:01:01.30,Cap,,0,0,0,,Itu yang point
+Dialogue: 0,0:01:01.30,0:01:02.00,Cap,,0,0,0,,yang paling saya
+Dialogue: 0,0:01:02.00,0:01:02.68,Cap,,0,0,0,,nak beritahu,
+Dialogue: 0,0:01:02.68,0:01:03.76,Cap,,0,0,0,,{\c&H00E1FF&}yang paling penting{\c&HFFFFFF&}.
+Dialogue: 0,0:01:03.76,0:01:05.14,Cap,,0,0,0,,Dia punya kesan,
+Dialogue: 0,0:01:05.14,0:01:06.00,Cap,,0,0,0,,dia punya bagus
+Dialogue: 0,0:01:06.00,0:01:06.58,Cap,,0,0,0,,tak bagus,
+Dialogue: 0,0:01:06.58,0:01:07.00,Cap,,0,0,0,,anda {\c&H00E1FF&}tak perlu{\c&HFFFFFF&}
+Dialogue: 0,0:01:07.00,0:01:08.96,Cap,,0,0,0,,{\c&H00E1FF&}risau lah{\c&HFFFFFF&}, kak.
