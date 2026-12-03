@@ -1,0 +1,66 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins,82,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,3.6,1.4,2,40,40,500,1
+Style: Head,Poppins,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,4.2,1.6,8,60,60,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.50,Cap,,0,0,0,,Akak-akak dalam live ni,
+Dialogue: 0,0:00:01.50,0:00:02.52,Cap,,0,0,0,,okay, kita bukan ada
+Dialogue: 0,0:00:02.52,0:00:04.02,Cap,,0,0,0,,saya dan Chef sahaja.
+Dialogue: 0,0:00:04.02,0:00:05.52,Cap,,0,0,0,,Kita ada {\c&H00E1FF&}founder{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.52,0:00:06.86,Cap,,0,0,0,,sekali, akak-akak.
+Dialogue: 0,0:00:06.86,0:00:07.44,Cap,,0,0,0,,Saya nak tanya,
+Dialogue: 0,0:00:07.44,0:00:08.34,Cap,,0,0,0,,{\c&H00E1FF&}kenapa dia buat{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.34,0:00:08.90,Cap,,0,0,0,,{\c&H00E1FF&}produk ni{\c&HFFFFFF&}.
+Dialogue: 0,0:00:08.90,0:00:09.98,Cap,,0,0,0,,Sebab saya tak mahu
+Dialogue: 0,0:00:09.98,0:00:10.70,Cap,,0,0,0,,orang beli
+Dialogue: 0,0:00:10.70,0:00:11.60,Cap,,0,0,0,,{\c&H00E1FF&}sekadar beli{\c&HFFFFFF&}.
+Dialogue: 0,0:00:11.60,0:00:12.90,Cap,,0,0,0,,Saya nak orang tahu
+Dialogue: 0,0:00:12.90,0:00:13.98,Cap,,0,0,0,,kenapa produk ni
+Dialogue: 0,0:00:13.98,0:00:14.76,Cap,,0,0,0,,dia buat.
+Dialogue: 0,0:00:14.76,0:00:15.82,Cap,,0,0,0,,Kenapa {\c&H00E1FF&}Zafesha{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.82,0:00:16.77,Cap,,0,0,0,,ni {\c&H00E1FF&}wujud{\c&HFFFFFF&}?
+Dialogue: 0,0:00:16.77,0:00:20.05,Cap,,0,0,0,,KS dulu {\c&H00E1FF&}jururawat{\c&HFFFFFF&}, Chef.
+Dialogue: 0,0:00:20.05,0:00:22.21,Cap,,0,0,0,,KS, nurse, 9 tahun.
+Dialogue: 0,0:00:22.21,0:00:23.29,Cap,,0,0,0,,Eh, {\c&H00E1FF&}13 tahun{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.29,0:00:24.73,Cap,,0,0,0,,jadi jururawat.
+Dialogue: 0,0:00:24.73,0:00:25.67,Cap,,0,0,0,,Haa, kan.
+Dialogue: 0,0:00:25.67,0:00:27.57,Cap,,0,0,0,,13 tahun jadi nurse.
+Dialogue: 0,0:00:27.57,0:00:29.09,Cap,,0,0,0,,Okey, jadi bila kita jadi
+Dialogue: 0,0:00:29.09,0:00:29.85,Cap,,0,0,0,,{\c&H00E1FF&}nurse{\c&HFFFFFF&} ni, Chef,
+Dialogue: 0,0:00:29.85,0:00:30.57,Cap,,0,0,0,,kita memang
+Dialogue: 0,0:00:30.57,0:00:32.05,Cap,,0,0,0,,{\c&H00E1FF&}disuruh bersiap{\c&HFFFFFF&}.
+Dialogue: 0,0:00:32.05,0:00:32.69,Cap,,0,0,0,,Sebab kita jaga
+Dialogue: 0,0:00:32.69,0:00:33.31,Cap,,0,0,0,,{\c&H00E1FF&}orang sakit{\c&HFFFFFF&}.
+Dialogue: 0,0:00:33.31,0:00:34.49,Cap,,0,0,0,,Bila jaga orang sakit,
+Dialogue: 0,0:00:34.49,0:00:35.75,Cap,,0,0,0,,nurse pun sememeh,
+Dialogue: 0,0:00:35.75,0:00:36.49,Cap,,0,0,0,,macam mana kita nak
+Dialogue: 0,0:00:36.49,0:00:38.17,Cap,,0,0,0,,jaga orang sakit?
+Dialogue: 0,0:00:38.17,0:00:39.61,Cap,,0,0,0,,Jadinya, kat situ lah
+Dialogue: 0,0:00:39.61,0:00:41.09,Cap,,0,0,0,,{\c&H00E1FF&}terkeluarnya idea{\c&HFFFFFF&},
+Dialogue: 0,0:00:41.09,0:00:42.83,Cap,,0,0,0,,kan, kita nak keluarkan
+Dialogue: 0,0:00:42.83,0:00:43.33,Cap,,0,0,0,,satu {\c&H00E1FF&}foundation{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.33,0:00:44.03,Cap,,0,0,0,,yang boleh pakai
+Dialogue: 0,0:00:44.03,0:00:44.63,Cap,,0,0,0,,{\c&H00E1FF&}hari-hari{\c&HFFFFFF&}.
+Dialogue: 0,0:00:44.63,0:00:45.69,Cap,,0,0,0,,Tapi bukan saja
+Dialogue: 0,0:00:45.69,0:00:46.77,Cap,,0,0,0,,{\c&H00E1FF&}colour{\c&HFFFFFF&}.
+Dialogue: 0,0:00:46.77,0:00:47.39,Cap,,0,0,0,,Haa, kita tak nak
+Dialogue: 0,0:00:47.39,0:00:47.93,Cap,,0,0,0,,pakai foundation
+Dialogue: 0,0:00:47.93,0:00:48.85,Cap,,0,0,0,,tapi {\c&H00E1FF&}colour je{\c&HFFFFFF&}.
+Dialogue: 0,0:00:48.85,0:00:49.93,Cap,,0,0,0,,Haa, kita tak nak, Chef.
+Dialogue: 0,0:00:49.93,0:00:51.03,Cap,,0,0,0,,{\c&H00E1FF&}Tak dapat manfaat{\c&HFFFFFF&}.
+Dialogue: 0,0:00:51.03,0:00:52.95,Cap,,0,0,0,,Kita nak ada colour
+Dialogue: 0,0:00:52.95,0:00:53.81,Cap,,0,0,0,,pakai foundation,
+Dialogue: 0,0:00:53.81,0:00:55.29,Cap,,0,0,0,,tapi ada juga bahan
+Dialogue: 0,0:00:55.29,0:00:55.93,Cap,,0,0,0,,yang {\c&H00E1FF&}boleh merawat{\c&HFFFFFF&}.
+Dialogue: 0,0:00:55.93,0:00:56.73,Cap,,0,0,0,,Sebab itulah
+Dialogue: 0,0:00:56.73,0:00:57.71,Cap,,0,0,0,,{\c&H00E1FF&}Zafesha Foundation{\c&HFFFFFF&}
+Dialogue: 0,0:00:57.71,0:01:00.84,Cap,,0,0,0,,ni {\c&H00E1FF&}wujud{\c&HFFFFFF&}. Okey?

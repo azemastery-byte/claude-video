@@ -1,0 +1,250 @@
+{
+ "xfade": 0.25,
+ "outro_hold": 0.7,
+ "blocks": [
+  {
+   "in": 3573.4,
+   "out": 3590.42,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     567,
+     1008,
+     77,
+     272
+    ],
+    "zoom_to": 1.06,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Akak-akak dalam live ni,",
+     6
+    ],
+    [
+     "okay, kita bukan ada",
+     4
+    ],
+    [
+     "saya dan Chef sahaja.",
+     4
+    ],
+    [
+     "Kita ada *founder*",
+     3
+    ],
+    [
+     "sekali, akak-akak.",
+     3
+    ],
+    [
+     "Saya nak tanya,",
+     3
+    ],
+    [
+     "*kenapa dia buat*",
+     3
+    ],
+    [
+     "*produk ni*.",
+     2
+    ],
+    [
+     "Sebab saya tak mahu",
+     4
+    ],
+    [
+     "orang beli",
+     2
+    ],
+    [
+     "*sekadar beli*.",
+     2
+    ],
+    [
+     "Saya nak orang tahu",
+     4
+    ],
+    [
+     "kenapa produk ni",
+     3
+    ],
+    [
+     "dia buat.",
+     2
+    ],
+    [
+     "Kenapa *Zafesha*",
+     2
+    ],
+    [
+     "ni *wujud*?",
+     2
+    ]
+   ]
+  },
+  {
+   "in": 3657.18,
+   "out": 3700.55,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     567,
+     1008,
+     77,
+     272
+    ],
+    "zoom_to": 1.1,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "KS dulu *jururawat*, Chef.",
+     5
+    ],
+    [
+     "KS, nurse, 9 tahun.",
+     4
+    ],
+    [
+     "Eh, *13 tahun*",
+     3
+    ],
+    [
+     "jadi jururawat.",
+     6
+    ],
+    [
+     "Haa, kan.",
+     2
+    ],
+    [
+     "13 tahun jadi nurse.",
+     6
+    ],
+    [
+     "Okey, jadi bila kita jadi",
+     5
+    ],
+    [
+     "*nurse* ni, Chef,",
+     3
+    ],
+    [
+     "kita memang",
+     2
+    ],
+    [
+     "*disuruh bersiap*.",
+     3
+    ],
+    [
+     "Sebab kita jaga",
+     3
+    ],
+    [
+     "*orang sakit*.",
+     2
+    ],
+    [
+     "Bila jaga orang sakit,",
+     4
+    ],
+    [
+     "nurse pun sememeh,",
+     3
+    ],
+    [
+     "macam mana kita nak",
+     4
+    ],
+    [
+     "jaga orang sakit?",
+     3
+    ],
+    [
+     "Jadinya, kat situ lah",
+     4
+    ],
+    [
+     "*terkeluarnya idea*,",
+     2
+    ],
+    [
+     "kan, kita nak keluarkan",
+     4
+    ],
+    [
+     "satu *foundation*",
+     2
+    ],
+    [
+     "yang boleh pakai",
+     3
+    ],
+    [
+     "*hari-hari*.",
+     2
+    ],
+    [
+     "Tapi bukan saja",
+     3
+    ],
+    [
+     "*colour*.",
+     2
+    ],
+    [
+     "Haa, kita tak nak",
+     4
+    ],
+    [
+     "pakai foundation",
+     2
+    ],
+    [
+     "tapi *colour je*.",
+     3
+    ],
+    [
+     "Haa, kita tak nak, Chef.",
+     5
+    ],
+    [
+     "*Tak dapat manfaat*.",
+     3
+    ],
+    [
+     "Kita nak ada colour",
+     4
+    ],
+    [
+     "pakai foundation,",
+     2
+    ],
+    [
+     "tapi ada juga bahan",
+     4
+    ],
+    [
+     "yang *boleh merawat*.",
+     3
+    ],
+    [
+     "Sebab itulah",
+     2
+    ],
+    [
+     "*Zafesha Foundation*",
+     2
+    ],
+    [
+     "ni *wujud*. Okey?",
+     3
+    ]
+   ]
+  }
+ ]
+}
