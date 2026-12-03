@@ -1,0 +1,293 @@
+{
+ "xfade": 0.25,
+ "outro_hold": 0.7,
+ "blocks": [
+  {
+   "in": 3596.7,
+   "out": 3599.12,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     567,
+     1008,
+     77,
+     272
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Kak, boleh cerita",
+     3
+    ],
+    [
+     "sikit tak?",
+     2
+    ],
+    [
+     "Kenapa *Zafesha* ni...",
+     3
+    ]
+   ]
+  },
+  {
+   "in": 3600.1,
+   "out": 3603.61,
+   "frame": {
+    "mode": "static",
+    "crop": [
+     486,
+     864,
+     117,
+     272
+    ]
+   },
+   "captions": [
+    [
+     "*Ditubuhkan*,",
+     1
+    ],
+    [
+     "dibuat untuk apa?",
+     3
+    ],
+    [
+     "Nak settle",
+     2
+    ],
+    [
+     "*masalah apa*",
+     2
+    ],
+    [
+     "sebenarnya?",
+     1
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 3629.36,
+   "out": 3641.52,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     567,
+     1008,
+     77,
+     272
+    ],
+    "zoom_to": 1.06,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "KS nak selesaikan",
+     4
+    ],
+    [
+     "satu *masalah wanita*",
+     3
+    ],
+    [
+     "dekat Malaysia ni.",
+     3
+    ],
+    [
+     "Bukan Malaysia,",
+     2
+    ],
+    [
+     "KS tahu,",
+     2
+    ],
+    [
+     "bila umur dah",
+     3
+    ],
+    [
+     "*40, 50, 60, 70*,",
+     4
+    ],
+    [
+     "kita ni nak",
+     3
+    ],
+    [
+     "*nampak kemas*.",
+     3
+    ],
+    [
+     "Tapi pilihan yang ada",
+     4
+    ],
+    [
+     "dekat pasaran tu",
+     3
+    ],
+    [
+     "*tak banyak*.",
+     2
+    ]
+   ],
+   "xf": 0.25
+  },
+  {
+   "in": 3657.18,
+   "out": 3660.16,
+   "frame": {
+    "mode": "static",
+    "crop": [
+     486,
+     864,
+     117,
+     272
+    ]
+   },
+   "captions": [
+    [
+     "KS dulu *jururawat*.",
+     3
+    ]
+   ],
+   "xf": 0.25
+  },
+  {
+   "in": 3665.94,
+   "out": 3684.92,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     567,
+     1008,
+     77,
+     272
+    ],
+    "zoom_to": 1.06,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "*13 tahun* jadi nurse.",
+     4
+    ],
+    [
+     "Jadi, bila kita",
+     3
+    ],
+    [
+     "jadi nurse ni, Chef,",
+     4
+    ],
+    [
+     "kita memang",
+     2
+    ],
+    [
+     "*disuruh bersiap*",
+     3
+    ],
+    [
+     "sebab kita jaga",
+     3
+    ],
+    [
+     "*orang sakit*.",
+     2
+    ],
+    [
+     "Bila jaga orang sakit,",
+     4
+    ],
+    [
+     "nurse pun sememeh,",
+     3
+    ],
+    [
+     "macam mana kita nak",
+     4
+    ],
+    [
+     "jaga orang sakit?",
+     3
+    ],
+    [
+     "Jadinya, kat situ lah",
+     4
+    ],
+    [
+     "*terkeluarnya idea*,",
+     2
+    ],
+    [
+     "kan? Kita nak keluarkan",
+     4
+    ],
+    [
+     "satu *foundation*",
+     2
+    ],
+    [
+     "yang boleh pakai",
+     3
+    ],
+    [
+     "*hari-hari*.",
+     2
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 3691.5,
+   "out": 3700.55,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     486,
+     864,
+     117,
+     272
+    ],
+    "zoom_to": 1.04,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Kita nak ada colour",
+     4
+    ],
+    [
+     "pakai foundation,",
+     2
+    ],
+    [
+     "tapi ada juga bahan",
+     4
+    ],
+    [
+     "yang *boleh merawat*.",
+     3
+    ],
+    [
+     "Sebab itulah",
+     2
+    ],
+    [
+     "*Zafesha Foundation*",
+     2
+    ],
+    [
+     "ni *wujud*.",
+     2
+    ]
+   ],
+   "xf": 0
+  }
+ ]
+}
