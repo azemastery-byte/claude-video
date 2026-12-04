@@ -1,0 +1,252 @@
+{
+ "xfade": 0.25,
+ "outro_hold": 0.7,
+ "overlay": "/home/user/media2/design/k04_banner.png",
+ "blocks": [
+  {
+   "in": 39.25,
+   "out": 54.05,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "*Pejam celik*,",
+     3
+    ],
+    [
+     "pejam celik,",
+     2
+    ],
+    [
+     "dah nak masuk",
+     4
+    ],
+    [
+     "*bulan puasa*.",
+     2
+    ],
+    [
+     "Bulan puasa kita",
+     3
+    ],
+    [
+     "masuk *Februari*.",
+     3
+    ],
+    [
+     "Inilah *peluang*",
+     2
+    ],
+    [
+     "sebenarnya untuk kita",
+     3
+    ],
+    [
+     "sama-sama *start*",
+     3
+    ],
+    [
+     "*jaga muka*",
+     2
+    ],
+    [
+     "supaya raya nanti",
+     3
+    ],
+    [
+     "muka kita *berseri*.",
+     3
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 158.38,
+   "out": 191.2,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "KS dah *44*,",
+     3
+    ],
+    [
+     "Dayah 25.",
+     2
+    ],
+    [
+     "Jadi kita ni walaupun",
+     4
+    ],
+    [
+     "dah *berusia*,",
+     2
+    ],
+    [
+     "dah 40 lebih,",
+     3
+    ],
+    [
+     "memang *kena jaga*.",
+     3
+    ],
+    [
+     "Especially nak masuk",
+     3
+    ],
+    [
+     "*bulan puasa* kan.",
+     3
+    ],
+    [
+     "Bulan puasa ni",
+     3
+    ],
+    [
+     "kita ni banyak",
+     3
+    ],
+    [
+     "nak pergi",
+     2
+    ],
+    [
+     "*solat terawih*, kan.",
+     3
+    ],
+    [
+     "Betul tak?",
+     2
+    ],
+    [
+     "Takkanlah nak pergi",
+     3
+    ],
+    [
+     "solat terawih tu",
+     3
+    ],
+    [
+     "*seganlah* nak tunjuk",
+     4
+    ],
+    [
+     "muka kita *kusam* kan.",
+     4
+    ],
+    [
+     "Nanti orang *tegur* kan.",
+     4
+    ],
+    [
+     "*Niat* tu dah bagus dah",
+     5
+    ],
+    [
+     "nak pergi solat kan.",
+     4
+    ],
+    [
+     "Tiba-tiba orang tegur,",
+     5
+    ],
+    [
+     "\"Eh, kenapa muka",
+     3
+    ],
+    [
+     "nampak macam *pucat* je?",
+     4
+    ],
+    [
+     "Kenapa muka macam",
+     3
+    ],
+    [
+     "*tak berseri* je?\"",
+     3
+    ],
+    [
+     "*Dah tak syok dah*",
+     4
+    ],
+    [
+     "kat situ.",
+     2
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 210.49,
+   "out": 218.15,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Yang paling penting,",
+     3
+    ],
+    [
+     "step dia *tak susah*.",
+     4
+    ],
+    [
+     "*Tiga produk*",
+     2
+    ],
+    [
+     "dah cukup dah",
+     3
+    ],
+    [
+     "untuk *kegunaan harian*.",
+     3
+    ],
+    [
+     "Okay, pakai je",
+     3
+    ],
+    [
+     "*hari-hari*,",
+     2
+    ],
+    [
+     "insyaAllah.",
+     1
+    ]
+   ],
+   "xf": 0
+  }
+ ]
+}
