@@ -1,0 +1,65 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins,82,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,3.6,1.4,2,40,40,500,1
+Style: Head,Poppins,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,4.2,1.6,8,60,60,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.72,Cap,,0,0,0,,Tekstur dia
+Dialogue: 0,0:00:00.72,0:00:02.86,Cap,,0,0,0,,memang {\c&H00E1FF&}ringan{\c&HFFFFFF&}.
+Dialogue: 0,0:00:02.86,0:00:04.48,Cap,,0,0,0,,Bila kita sapu
+Dialogue: 0,0:00:04.48,0:00:05.34,Cap,,0,0,0,,dekat muka tu,
+Dialogue: 0,0:00:05.34,0:00:06.18,Cap,,0,0,0,,dia {\c&H00E1FF&}blend{\c&HFFFFFF&}.
+Dialogue: 0,0:00:06.18,0:00:07.30,Cap,,0,0,0,,Okay, bila kita
+Dialogue: 0,0:00:07.30,0:00:08.00,Cap,,0,0,0,,{\c&H00E1FF&}berpeluh{\c&HFFFFFF&},
+Dialogue: 0,0:00:08.00,0:00:08.70,Cap,,0,0,0,,dia memang
+Dialogue: 0,0:00:08.70,0:00:09.62,Cap,,0,0,0,,{\c&H00E1FF&}tak bercapuk{\c&HFFFFFF&}.
+Dialogue: 0,0:00:09.62,0:00:10.14,Cap,,0,0,0,,Okay, KS
+Dialogue: 0,0:00:10.14,0:00:11.58,Cap,,0,0,0,,tunjuk eh.
+Dialogue: 0,0:00:11.58,0:00:12.82,Cap,,0,0,0,,Ni KS dah {\c&H00E1FF&}spray{\c&HFFFFFF&},
+Dialogue: 0,0:00:12.82,0:00:13.36,Cap,,0,0,0,,nampak tak?
+Dialogue: 0,0:00:13.36,0:00:14.28,Cap,,0,0,0,,Dia macam ada
+Dialogue: 0,0:00:14.28,0:00:15.33,Cap,,0,0,0,,{\c&H00E1FF&}air-air{\c&HFFFFFF&} kan?
+Dialogue: 0,0:00:15.33,0:00:16.79,Cap,,0,0,0,,Bila dia {\c&H00E1FF&}berpeluh{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.79,0:00:17.41,Cap,,0,0,0,,macam ni,
+Dialogue: 0,0:00:17.41,0:00:19.83,Cap,,0,0,0,,okay, {\c&H00E1FF&}dab je{\c&HFFFFFF&}.
+Dialogue: 0,0:00:19.83,0:00:20.83,Cap,,0,0,0,,Haa, {\c&H00E1FF&}sangat-sangat{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.83,0:00:21.61,Cap,,0,0,0,,{\c&H00E1FF&}mudah{\c&HFFFFFF&} kan?
+Dialogue: 0,0:00:21.61,0:00:22.59,Cap,,0,0,0,,Haa, kalau yang mana
+Dialogue: 0,0:00:22.59,0:00:23.01,Cap,,0,0,0,,yang jenis
+Dialogue: 0,0:00:23.01,0:00:24.55,Cap,,0,0,0,,{\c&H00E1FF&}kuat berpeluh{\c&HFFFFFF&} kan?
+Dialogue: 0,0:00:24.55,0:00:25.59,Cap,,0,0,0,,Duduk pun berpeluh,
+Dialogue: 0,0:00:25.59,0:00:25.99,Cap,,0,0,0,,{\c&H00E1FF&}jangan risau{\c&HFFFFFF&},
+Dialogue: 0,0:00:25.99,0:00:28.31,Cap,,0,0,0,,pakai je foundation ni.
+Dialogue: 0,0:00:28.31,0:00:28.93,Cap,,0,0,0,,Haa, dia
+Dialogue: 0,0:00:28.93,0:00:30.08,Cap,,0,0,0,,{\c&H00E1FF&}still maintain{\c&HFFFFFF&}.
+Dialogue: 0,0:00:30.08,0:00:30.72,Cap,,0,0,0,,So kita
+Dialogue: 0,0:00:30.72,0:00:31.34,Cap,,0,0,0,,{\c&H00E1FF&}dah tak risau{\c&HFFFFFF&}.
+Dialogue: 0,0:00:31.34,0:00:31.96,Cap,,0,0,0,,Yang penting,
+Dialogue: 0,0:00:31.96,0:00:33.54,Cap,,0,0,0,,janganlah lap tu
+Dialogue: 0,0:00:33.54,0:00:36.20,Cap,,0,0,0,,macam {\c&H00E1FF&}kasar-kasar{\c&HFFFFFF&}.
+Dialogue: 0,0:00:36.20,0:00:38.24,Cap,,0,0,0,,Kita {\c&H00E1FF&}dab je{\c&HFFFFFF&}.
+Dialogue: 0,0:00:38.24,0:00:39.10,Cap,,0,0,0,,Lepas tu kalau
+Dialogue: 0,0:00:39.10,0:00:40.26,Cap,,0,0,0,,rasa macam, eh,
+Dialogue: 0,0:00:40.26,0:00:41.70,Cap,,0,0,0,,nak pergi {\c&H00E1FF&}buka puasa{\c&HFFFFFF&},
+Dialogue: 0,0:00:41.70,0:00:42.42,Cap,,0,0,0,,takkanlah
+Dialogue: 0,0:00:42.42,0:00:44.42,Cap,,0,0,0,,tadi dah berpeluh dah.
+Dialogue: 0,0:00:44.42,0:00:45.64,Cap,,0,0,0,,Takut apa?
+Dialogue: 0,0:00:45.64,0:00:46.06,Cap,,0,0,0,,{\c&H00E1FF&}Foundation{\c&HFFFFFF&} dah
+Dialogue: 0,0:00:46.06,0:00:46.82,Cap,,0,0,0,,hilang kan?
+Dialogue: 0,0:00:46.82,0:00:47.72,Cap,,0,0,0,,Kita dah pun
+Dialogue: 0,0:00:47.72,0:00:48.52,Cap,,0,0,0,,dah lap kan?
+Dialogue: 0,0:00:48.52,0:00:49.10,Cap,,0,0,0,,Macam tu.
+Dialogue: 0,0:00:49.10,0:00:51.14,Cap,,0,0,0,,Boleh je {\c&H00E1FF&}lapiskan{\c&HFFFFFF&} sahaja.
+Dialogue: 0,0:00:51.14,0:00:52.90,Cap,,0,0,0,,Okay, {\c&H00E1FF&}siap{\c&HFFFFFF&}!
+Dialogue: 0,0:00:52.90,0:00:54.50,Cap,,0,0,0,,Siap.
+Dialogue: 0,0:00:54.50,0:00:55.64,Cap,,0,0,0,,Kan, ada yang {\c&H00E1FF&}mudah{\c&HFFFFFF&},
+Dialogue: 0,0:00:55.64,0:00:56.16,Cap,,0,0,0,,kenapa kita nak
+Dialogue: 0,0:00:56.16,0:00:58.12,Cap,,0,0,0,,yang {\c&H00E1FF&}susah{\c&HFFFFFF&}, kan?

@@ -1,0 +1,319 @@
+{
+ "xfade": 0.25,
+ "outro_hold": 0.7,
+ "overlay": "/home/user/media2/design/k03_banner.png",
+ "blocks": [
+  {
+   "in": 2921.57,
+   "out": 2933.15,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Tekstur dia",
+     2
+    ],
+    [
+     "memang *ringan*.",
+     2
+    ],
+    [
+     "Bila kita sapu",
+     3
+    ],
+    [
+     "dekat muka tu,",
+     3
+    ],
+    [
+     "dia *blend*.",
+     2
+    ],
+    [
+     "Okay, bila kita",
+     3
+    ],
+    [
+     "*berpeluh*,",
+     1
+    ],
+    [
+     "dia memang",
+     2
+    ],
+    [
+     "*tak bercapuk*.",
+     2
+    ],
+    [
+     "Okay, KS",
+     2
+    ],
+    [
+     "tunjuk eh.",
+     2
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 2935.55,
+   "out": 2939.3,
+   "frame": {
+    "mode": "static",
+    "crop": [
+     666,
+     1184,
+     27,
+     40
+    ]
+   },
+   "captions": [
+    [
+     "Ni KS dah *spray*,",
+     4
+    ],
+    [
+     "nampak tak?",
+     2
+    ],
+    [
+     "Dia macam ada",
+     3
+    ],
+    [
+     "*air-air* kan?",
+     3
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 2941.95,
+   "out": 2946.45,
+   "frame": {
+    "mode": "static",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ]
+   },
+   "captions": [
+    [
+     "Bila dia *berpeluh*",
+     3
+    ],
+    [
+     "macam ni,",
+     2
+    ],
+    [
+     "okay, *dab je*.",
+     3
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 2951.95,
+   "out": 2962.2,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     666,
+     1184,
+     27,
+     40
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Haa, *sangat-sangat*",
+     3
+    ],
+    [
+     "*mudah* kan?",
+     2
+    ],
+    [
+     "Haa, kalau yang mana",
+     4
+    ],
+    [
+     "yang jenis",
+     2
+    ],
+    [
+     "*kuat berpeluh* kan?",
+     3
+    ],
+    [
+     "Duduk pun berpeluh,",
+     3
+    ],
+    [
+     "*jangan risau*,",
+     2
+    ],
+    [
+     "pakai je foundation ni.",
+     4
+    ],
+    [
+     "Haa, dia",
+     2
+    ],
+    [
+     "*still maintain*.",
+     2
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 2963.8,
+   "out": 2984.86,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "So kita",
+     2
+    ],
+    [
+     "*dah tak risau*.",
+     3
+    ],
+    [
+     "Yang penting,",
+     2
+    ],
+    [
+     "janganlah lap tu",
+     3
+    ],
+    [
+     "macam *kasar-kasar*.",
+     3
+    ],
+    [
+     "Kita *dab je*.",
+     3
+    ],
+    [
+     "Lepas tu kalau",
+     3
+    ],
+    [
+     "rasa macam, eh,",
+     3
+    ],
+    [
+     "nak pergi *buka puasa*,",
+     4
+    ],
+    [
+     "takkanlah",
+     1
+    ],
+    [
+     "tadi dah berpeluh dah.",
+     4
+    ],
+    [
+     "Takut apa?",
+     2
+    ],
+    [
+     "*Foundation* dah",
+     2
+    ],
+    [
+     "hilang kan?",
+     2
+    ],
+    [
+     "Kita dah pun",
+     3
+    ],
+    [
+     "dah lap kan?",
+     3
+    ],
+    [
+     "Macam tu.",
+     2
+    ],
+    [
+     "Boleh je *lapiskan* sahaja.",
+     4
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 2996.3,
+   "out": 3002.58,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     666,
+     1184,
+     27,
+     40
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Okay, *siap*!",
+     2
+    ],
+    [
+     "Siap.",
+     1
+    ],
+    [
+     "Kan, ada yang *mudah*,",
+     4
+    ],
+    [
+     "kenapa kita nak",
+     3
+    ],
+    [
+     "yang *susah*, kan?",
+     3
+    ]
+   ],
+   "xf": 0
+  }
+ ]
+}
