@@ -1,0 +1,301 @@
+{
+ "xfade": 0.25,
+ "outro_hold": 0.7,
+ "overlay": "/home/user/media3/design/p01_banner.png",
+ "blocks": [
+  {
+   "in": 7832.8,
+   "out": 7859.86,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Orang lelaki ni,",
+     4
+    ],
+    [
+     "*suami* ni,",
+     2
+    ],
+    [
+     "dia *malu nak tegur* sebenarnya.",
+     5
+    ],
+    [
+     "Sebab nak apa?",
+     3
+    ],
+    [
+     "Nak *jaga hati isteri*.",
+     4
+    ],
+    [
+     "Tapi si isteri",
+     3
+    ],
+    [
+     "kena faham-faham,",
+     3
+    ],
+    [
+     "yes, betul.",
+     2
+    ],
+    [
+     "Tak nak gaduh.",
+     3
+    ],
+    [
+     "Sebab tu kalau",
+     3
+    ],
+    [
+     "isteri kita tanya,",
+     3
+    ],
+    [
+     "kita mesti jawab,",
+     3
+    ],
+    [
+     "sentiasa: \"Okay, *cantik*\"",
+     3
+    ],
+    [
+     "dan sebagainya kan.",
+     3
+    ],
+    [
+     "Tapi kita nak",
+     3
+    ],
+    [
+     "benda tu *truth*.",
+     3
+    ],
+    [
+     "Maksudnya, kulit okay,",
+     4
+    ],
+    [
+     "tak ada *bintik* tak?",
+     5
+    ],
+    [
+     "Tak ada.",
+     2
+    ],
+    [
+     "Jadi kita kena",
+     3
+    ],
+    [
+     "faham-faham sendiri.",
+     3
+    ],
+    [
+     "Tapi tak ada",
+     3
+    ],
+    [
+     "yang betul lah,",
+     3
+    ],
+    [
+     "yang *betul-betul*",
+     3
+    ],
+    [
+     "lah kita nak.",
+     3
+    ],
+    [
+     "Ya, betul.",
+     2
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 7911.62,
+   "out": 7921.83,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     666,
+     1184,
+     54,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.0
+   },
+   "captions": [
+    [
+     "Sebab Kak Sha,",
+     3
+    ],
+    [
+     "suami pun dia",
+     3
+    ],
+    [
+     "*terima kenyataan*.",
+     2
+    ],
+    [
+     "Katakan umur isterinya",
+     3
+    ],
+    [
+     "dah *60 lebih*.",
+     4
+    ],
+    [
+     "Kan dia pun okey sangat",
+     5
+    ],
+    [
+     "dengan umurnya,",
+     2
+    ],
+    [
+     "sebab dia pun",
+     3
+    ],
+    [
+     "dah *tua* juga.",
+     3
+    ],
+    [
+     "Dia pun dah *berkedut*.",
+     4
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 7942.7,
+   "out": 7975.6,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Haa, cumanya,",
+     2
+    ],
+    [
+     "kalau muka tu *bersih*,",
+     4
+    ],
+    [
+     "Kak Sha,",
+     2
+    ],
+    [
+     "haa, dia lagi,",
+     3
+    ],
+    [
+     "lagi *menawan* kat situ.",
+     4
+    ],
+    [
+     "Haa, *kemas* kan?",
+     3
+    ],
+    [
+     "Ya, kita bukan mengharapkan",
+     4
+    ],
+    [
+     "isteri kita *umur 16 tahun*.",
+     5
+    ],
+    [
+     "Benda tu *tak mungkin*,",
+     4
+    ],
+    [
+     "sebab kita pun tak sedar.",
+     5
+    ],
+    [
+     "Kita ni pun dah *berkedut*,",
+     5
+    ],
+    [
+     "kita ni dah\u2026",
+     5
+    ],
+    [
+     "dan sebagainya kat situ.",
+     3
+    ],
+    [
+     "Ya, *biar kita tua bersama*, ya?",
+     6
+    ],
+    [
+     "Ya, ini pandangan",
+     3
+    ],
+    [
+     "sebagai seorang *lelaki*,",
+     3
+    ],
+    [
+     "sebagai seorang *suami*, gitu.",
+     4
+    ],
+    [
+     "\"Abang, ni okey tak?\"",
+     6
+    ],
+    [
+     "Haa?",
+     1
+    ],
+    [
+     "*Sangat*.",
+     1
+    ],
+    [
+     "\"Macam *tak ikhlas* je!\"",
+     4
+    ],
+    [
+     "Tak nak, kita ikhlas,",
+     4
+    ],
+    [
+     "kita *ikhlas dalam hati*.",
+     4
+    ]
+   ],
+   "xf": 0
+  }
+ ],
+ "cap_mv": 620
+}
