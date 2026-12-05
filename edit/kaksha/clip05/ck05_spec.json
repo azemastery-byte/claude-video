@@ -1,0 +1,276 @@
+{
+ "xfade": 0.25,
+ "outro_hold": 0.7,
+ "overlay": "/home/user/media2/design/k05_banner.png",
+ "blocks": [
+  {
+   "in": 4162.81,
+   "out": 4188.0,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Macam KS dah",
+     3
+    ],
+    [
+     "*40 lebih* kan.",
+     3
+    ],
+    [
+     "Lagi sebulan je",
+     4
+    ],
+    [
+     "nak *45*.",
+     2
+    ],
+    [
+     "Jadi kita *faham*,",
+     3
+    ],
+    [
+     "kita nak yang *ringkas*,",
+     4
+    ],
+    [
+     "kita nak yang *mudah*.",
+     5
+    ],
+    [
+     "Kita tak nak",
+     3
+    ],
+    [
+     "*complicated*.",
+     1
+    ],
+    [
+     "Kita dah cukup",
+     3
+    ],
+    [
+     "dah *serabut*",
+     2
+    ],
+    [
+     "dengan kehidupan kita.",
+     3
+    ],
+    [
+     "Ya. Okay, kan.",
+     3
+    ],
+    [
+     "Nak *bangun tidur*,",
+     3
+    ],
+    [
+     "nak *kemas rumah*,",
+     3
+    ],
+    [
+     "nak *masak*, nak *basuh*,",
+     5
+    ],
+    [
+     "nak pergi *kerja* lagi,",
+     4
+    ],
+    [
+     "nak uruskan",
+     2
+    ],
+    [
+     "*anak-anak* lagi.",
+     3
+    ],
+    [
+     "Kalau anak-anak",
+     3
+    ],
+    [
+     "masih kecil.",
+     2
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 4199.1,
+   "out": 4209.72,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Okay, jadinya",
+     2
+    ],
+    [
+     "bila kita dah *serabut*",
+     4
+    ],
+    [
+     "dengan kehidupan",
+     2
+    ],
+    [
+     "kita seharian,",
+     2
+    ],
+    [
+     "kita naklah",
+     3
+    ],
+    [
+     "*jaga muka* kita ni",
+     4
+    ],
+    [
+     "yang *seringkas boleh*,",
+     3
+    ],
+    [
+     "tapi dah boleh",
+     3
+    ],
+    [
+     "memberi *manfaat*.",
+     2
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 4377.88,
+   "out": 4404.96,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Okay, kalau ada yang tanya,",
+     5
+    ],
+    [
+     "\"KS, saya *umur 60*,",
+     4
+    ],
+    [
+     "*sesuai* ke?\"",
+     2
+    ],
+    [
+     "*Sesuai sangat*, akak.",
+     3
+    ],
+    [
+     "KS memang *encourage*,",
+     3
+    ],
+    [
+     "suggest kan.",
+     2
+    ],
+    [
+     "Walaupun kita ni",
+     3
+    ],
+    [
+     "tak kira lah",
+     3
+    ],
+    [
+     "*50, 60, 70, 80*",
+     4
+    ],
+    [
+     "ke sekalipun,",
+     3
+    ],
+    [
+     "*jagalah penampilan*",
+     2
+    ],
+    [
+     "wajah kita, insyaAllah.",
+     3
+    ],
+    [
+     "Kita bukan nak",
+     3
+    ],
+    [
+     "lebih-lebih,",
+     2
+    ],
+    [
+     "ataupun kita bukan nak",
+     4
+    ],
+    [
+     "nampak *lebih muda*",
+     3
+    ],
+    [
+     "macam usia kita",
+     3
+    ],
+    [
+     "*20 tahun*.",
+     2
+    ],
+    [
+     "Tapi cukuplah",
+     3
+    ],
+    [
+     "muka kita nampak *berseri*,",
+     4
+    ],
+    [
+     "nampak *sihat*, kan?",
+     3
+    ],
+    [
+     "Orang kata",
+     2
+    ],
+    [
+     "*sedap mata memandang*.",
+     3
+    ]
+   ],
+   "xf": 0
+  }
+ ]
+}
