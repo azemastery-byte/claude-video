@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins,82,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,3.6,1.4,2,40,40,500,1
+Style: Head,Poppins,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,4.2,1.6,8,60,60,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.98,Cap,,0,0,0,,Okay, boleh tengok
+Dialogue: 0,0:00:00.98,0:00:02.16,Cap,,0,0,0,,{\c&H00E1FF&}lapisan{\c&HFFFFFF&} dia {\c&H00E1FF&}tebal{\c&HFFFFFF&}.
+Dialogue: 0,0:00:02.16,0:00:03.58,Cap,,0,0,0,,Sebab tu satu muka je
+Dialogue: 0,0:00:03.58,0:00:05.08,Cap,,0,0,0,,dah boleh bersihkan.
+Dialogue: 0,0:00:05.08,0:00:05.62,Cap,,0,0,0,,Eh, {\c&H00E1FF&}satu helai{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.62,0:00:06.66,Cap,,0,0,0,,dah boleh {\c&H00E1FF&}bersihkan{\c&HFFFFFF&}.
+Dialogue: 0,0:00:06.66,0:00:07.90,Cap,,0,0,0,,Boleh pakai {\c&H00E1FF&}depan{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.90,0:00:08.86,Cap,,0,0,0,,dan juga {\c&H00E1FF&}belakang{\c&HFFFFFF&}.
+Dialogue: 0,0:00:08.86,0:00:10.16,Cap,,0,0,0,,Okay, kalau macam KS,
+Dialogue: 0,0:00:10.16,0:00:12.64,Cap,,0,0,0,,KS akan {\c&H00E1FF&}lap sini{\c&HFFFFFF&}.
+Dialogue: 0,0:00:12.64,0:00:13.54,Cap,,0,0,0,,Satu.
+Dialogue: 0,0:00:13.54,0:00:15.72,Cap,,0,0,0,,Lepas tu sebelah lagi,
+Dialogue: 0,0:00:15.72,0:00:17.16,Cap,,0,0,0,,lap lagi sebelah.
+Dialogue: 0,0:00:17.16,0:00:19.06,Cap,,0,0,0,,Lepas tu {\c&H00E1FF&}pusingkan{\c&HFFFFFF&} lagi.
+Dialogue: 0,0:00:19.06,0:00:20.86,Cap,,0,0,0,,Lepas tu pusingkan balik,
+Dialogue: 0,0:00:20.86,0:00:21.72,Cap,,0,0,0,,lap balik.
+Dialogue: 0,0:00:21.72,0:00:22.91,Cap,,0,0,0,,{\c&H00E1FF&}Satu muka{\c&HFFFFFF&}.
+Dialogue: 0,0:00:22.91,0:00:24.43,Cap,,0,0,0,,Haa.
+Dialogue: 0,0:00:24.43,0:00:25.91,Cap,,0,0,0,,So kalau {\c&H00E1FF&}lipstick{\c&HFFFFFF&} tu pun
+Dialogue: 0,0:00:25.91,0:00:26.95,Cap,,0,0,0,,memang {\c&H00E1FF&}boleh tanggal{\c&HFFFFFF&}.
+Dialogue: 0,0:00:26.95,0:00:29.55,Cap,,0,0,0,,KS tunjuk.
+Dialogue: 0,0:00:29.55,0:00:30.99,Cap,,0,0,0,,Nampak?
+Dialogue: 0,0:00:30.99,0:00:32.89,Cap,,0,0,0,,Haa, ni KS
+Dialogue: 0,0:00:32.89,0:00:34.07,Cap,,0,0,0,,{\c&H00E1FF&}tak pakai lipstick{\c&HFFFFFF&} lah.
+Dialogue: 0,0:00:34.07,0:00:35.85,Cap,,0,0,0,,Haa, so untuk akak-akak
+Dialogue: 0,0:00:35.85,0:00:36.47,Cap,,0,0,0,,yang mana yang
+Dialogue: 0,0:00:36.47,0:00:38.01,Cap,,0,0,0,,{\c&H00E1FF&}susah nak cuci muka{\c&HFFFFFF&}.
+Dialogue: 0,0:00:38.01,0:00:38.59,Cap,,0,0,0,,Ya.
+Dialogue: 0,0:00:38.59,0:00:39.41,Cap,,0,0,0,,Ataupun orang kata
+Dialogue: 0,0:00:39.41,0:00:40.33,Cap,,0,0,0,,{\c&H00E1FF&}ambil masa{\c&HFFFFFF&} lah kan,
+Dialogue: 0,0:00:40.33,0:00:41.47,Cap,,0,0,0,,kalau dah pakai makeup ni
+Dialogue: 0,0:00:41.47,0:00:42.51,Cap,,0,0,0,,kena cuci betul-betul.
+Dialogue: 0,0:00:42.51,0:00:42.93,Cap,,0,0,0,,Tak apa.
+Dialogue: 0,0:00:42.93,0:00:43.11,Cap,,0,0,0,,Betul.
+Dialogue: 0,0:00:43.11,0:00:44.47,Cap,,0,0,0,,Pakai je {\c&H00E1FF&}makeup remover{\c&HFFFFFF&} kita
+Dialogue: 0,0:00:44.47,0:00:45.75,Cap,,0,0,0,,ataupun {\c&H00E1FF&}facial wipes{\c&HFFFFFF&} kita ni
+Dialogue: 0,0:00:45.75,0:00:46.45,Cap,,0,0,0,,memang {\c&H00E1FF&}senang{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.45,0:00:48.29,Cap,,0,0,0,,nak {\c&H00E1FF&}tanggalkan foundation{\c&HFFFFFF&} tu.
+Dialogue: 0,0:00:48.29,0:00:49.49,Cap,,0,0,0,,Betul. Nampak tak?
+Dialogue: 0,0:00:49.49,0:00:50.61,Cap,,0,0,0,,Haa, nampak kan?
+Dialogue: 0,0:00:50.61,0:00:51.81,Cap,,0,0,0,,Haa, ni muka KS
+Dialogue: 0,0:00:51.81,0:00:53.21,Cap,,0,0,0,,{\c&H00E1FF&}free{\c&HFFFFFF&}, tak ada apa-apa.
+Dialogue: 0,0:00:53.21,0:00:55.45,Cap,,0,0,0,,Ini ada {\c&H00E1FF&}foundation{\c&HFFFFFF&}.

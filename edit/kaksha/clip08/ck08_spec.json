@@ -1,0 +1,217 @@
+{
+ "xfade": 0.25,
+ "outro_hold": 0.7,
+ "overlay": "/home/user/media2/design/k08_banner.png",
+ "blocks": [
+  {
+   "in": 597.6,
+   "out": 620.51,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Okay, boleh tengok",
+     3
+    ],
+    [
+     "*lapisan* dia *tebal*.",
+     3
+    ],
+    [
+     "Sebab tu satu muka je",
+     5
+    ],
+    [
+     "dah boleh bersihkan.",
+     3
+    ],
+    [
+     "Eh, *satu helai*",
+     3
+    ],
+    [
+     "dah boleh *bersihkan*.",
+     3
+    ],
+    [
+     "Boleh pakai *depan*",
+     3
+    ],
+    [
+     "dan juga *belakang*.",
+     3
+    ],
+    [
+     "Okay, kalau macam KS,",
+     4
+    ],
+    [
+     "KS akan *lap sini*.",
+     5
+    ],
+    [
+     "Satu.",
+     1
+    ],
+    [
+     "Lepas tu sebelah lagi,",
+     5
+    ],
+    [
+     "lap lagi sebelah.",
+     3
+    ],
+    [
+     "Lepas tu *pusingkan* lagi.",
+     4
+    ],
+    [
+     "Lepas tu pusingkan balik,",
+     4
+    ],
+    [
+     "lap balik.",
+     2
+    ],
+    [
+     "*Satu muka*.",
+     2
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 620.51,
+   "out": 652.35,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     666,
+     1184,
+     27,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.0
+   },
+   "captions": [
+    [
+     "Haa.",
+     3
+    ],
+    [
+     "So kalau *lipstick* tu pun",
+     5
+    ],
+    [
+     "memang *boleh tanggal*.",
+     3
+    ],
+    [
+     "KS tunjuk.",
+     2
+    ],
+    [
+     "Nampak?",
+     1
+    ],
+    [
+     "Haa, ni KS",
+     3
+    ],
+    [
+     "*tak pakai lipstick* lah.",
+     4
+    ],
+    [
+     "Haa, so untuk akak-akak",
+     5
+    ],
+    [
+     "yang mana yang",
+     3
+    ],
+    [
+     "*susah nak cuci muka*.",
+     4
+    ],
+    [
+     "Ya.",
+     1
+    ],
+    [
+     "Ataupun orang kata",
+     3
+    ],
+    [
+     "*ambil masa* lah kan,",
+     4
+    ],
+    [
+     "kalau dah pakai makeup ni",
+     5
+    ],
+    [
+     "kena cuci betul-betul.",
+     4
+    ],
+    [
+     "Tak apa.",
+     2
+    ],
+    [
+     "Betul.",
+     1
+    ],
+    [
+     "Pakai je *makeup remover* kita",
+     5
+    ],
+    [
+     "ataupun *facial wipes* kita ni",
+     5
+    ],
+    [
+     "memang *senang*",
+     2
+    ],
+    [
+     "nak *tanggalkan foundation* tu.",
+     5
+    ],
+    [
+     "Betul. Nampak tak?",
+     3
+    ],
+    [
+     "Haa, nampak kan?",
+     3
+    ],
+    [
+     "Haa, ni muka KS",
+     4
+    ],
+    [
+     "*free*, tak ada apa-apa.",
+     5
+    ],
+    [
+     "Ini ada *foundation*.",
+     3
+    ]
+   ],
+   "xf": 0
+  }
+ ]
+}
