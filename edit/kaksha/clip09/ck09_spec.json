@@ -1,0 +1,229 @@
+{
+ "xfade": 0.25,
+ "outro_hold": 0.7,
+ "overlay": "/home/user/media2/design/k09_banner.png",
+ "blocks": [
+  {
+   "in": 2176.15,
+   "out": 2199.45,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "\"Tapi kalau saya",
+     4
+    ],
+    [
+     "*gelap*, gelap",
+     2
+    ],
+    [
+     "*hitam manis*,",
+     2
+    ],
+    [
+     "boleh ke, KS?\"",
+     3
+    ],
+    [
+     "*Boleh, sayang*.",
+     2
+    ],
+    [
+     "Boleh.",
+     1
+    ],
+    [
+     "Okay, ramai customer kita",
+     5
+    ],
+    [
+     "yang *Indian lady*,",
+     3
+    ],
+    [
+     "dia memang pakai",
+     3
+    ],
+    [
+     "*code 02*.",
+     2
+    ],
+    [
+     "Betul.",
+     1
+    ],
+    [
+     "Sebab dia kata",
+     3
+    ],
+    [
+     "*simple, nampak natural*.",
+     3
+    ],
+    [
+     "Okay, sebab kadang-kadang",
+     4
+    ],
+    [
+     "kita ni kulit gelap,",
+     4
+    ],
+    [
+     "kita *risau* dia",
+     3
+    ],
+    [
+     "*kelabu* tu kan.",
+     3
+    ],
+    [
+     "Haa, betul.",
+     2
+    ],
+    [
+     "Tapi foundation kita, Dayah,",
+     5
+    ],
+    [
+     "dia *tak menjadi kelabu*.",
+     4
+    ],
+    [
+     "Dia tak nampak kelabu,",
+     4
+    ],
+    [
+     "tak nampak *keputih-putihan*.",
+     4
+    ],
+    [
+     "Haa.",
+     1
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 2306.6,
+   "out": 2340.4,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     666,
+     1184,
+     27,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.0
+   },
+   "captions": [
+    [
+     "Okay, *abang-abang* kan",
+     4
+    ],
+    [
+     "yang ada kat dalam ni,",
+     5
+    ],
+    [
+     "abang-abang,",
+     2
+    ],
+    [
+     "kata-kata KS ni, kan,",
+     6
+    ],
+    [
+     "*boleh pakai*",
+     3
+    ],
+    [
+     "sesuai dengan isteri.",
+     3
+    ],
+    [
+     "Cuma dia lelaki,",
+     3
+    ],
+    [
+     "KS cadangkan",
+     3
+    ],
+    [
+     "*kosong dua*.",
+     2
+    ],
+    [
+     "Dia memang *nampak natural*.",
+     4
+    ],
+    [
+     "Okay, nampak tak?",
+     3
+    ],
+    [
+     "Ini *kosong satu*,",
+     3
+    ],
+    [
+     "ini *kosong dua*.",
+     3
+    ],
+    [
+     "Kalau KS pakai,",
+     3
+    ],
+    [
+     "dia tak ada sangat pun.",
+     5
+    ],
+    [
+     "Dia nampak macam ni,",
+     4
+    ],
+    [
+     "*langsat* sikit.",
+     2
+    ],
+    [
+     "Dia kena macam tu.",
+     4
+    ],
+    [
+     "Tapi kalau kulit",
+     3
+    ],
+    [
+     "*hitam manis*,",
+     2
+    ],
+    [
+     "dia akan jadi *gelap* tau.",
+     4
+    ],
+    [
+     "Betul?",
+     1
+    ],
+    [
+     "Dia *tak nampak kelabu*.",
+     4
+    ]
+   ],
+   "xf": 0
+  }
+ ]
+}
