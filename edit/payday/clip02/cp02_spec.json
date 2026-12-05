@@ -1,0 +1,294 @@
+{
+ "xfade": 0.25,
+ "outro_hold": 0.7,
+ "cap_mv": 620,
+ "overlay": "/home/user/media3/design/p02_banner.png",
+ "blocks": [
+  {
+   "in": 6554.3,
+   "out": 6605.7,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "KS, kenapa KS",
+     3
+    ],
+    [
+     "pakai *blusher* ni tau?",
+     4
+    ],
+    [
+     "KS ada *sejarah* tau, Dayah.",
+     5
+    ],
+    [
+     "Haa, sejarah.",
+     3
+    ],
+    [
+     "Kita cerita sejarah.",
+     3
+    ],
+    [
+     "Boleh.",
+     1
+    ],
+    [
+     "Okay, dulu bila pergi kerja,",
+     5
+    ],
+    [
+     "KS dulu *nurse* tau,",
+     4
+    ],
+    [
+     "*staff nurse*.",
+     2
+    ],
+    [
+     "Okay, KS dulu staff nurse.",
+     5
+    ],
+    [
+     "Kita ni bila kerja,",
+     4
+    ],
+    [
+     "kan biasa kita memang",
+     4
+    ],
+    [
+     "bersiap macam ni lah.",
+     4
+    ],
+    [
+     "Satu hari tu KS *lambat*.",
+     5
+    ],
+    [
+     "Okay, bila lambat,",
+     3
+    ],
+    [
+     "kita dah tak sempat",
+     4
+    ],
+    [
+     "dah nak bersiap.",
+     3
+    ],
+    [
+     "Haa, betul.",
+     2
+    ],
+    [
+     "Okay, jadi bila KS pakai",
+     5
+    ],
+    [
+     "*foundation sahaja*,",
+     2
+    ],
+    [
+     "orang *tegur*.",
+     2
+    ],
+    [
+     "\"Eh, kenapa muka",
+     4
+    ],
+    [
+     "*pucat* hari ni?",
+     3
+    ],
+    [
+     "Kenapa muka *pucat* hari ni?\"",
+     5
+    ],
+    [
+     "Haa, itulah punca",
+     3
+    ],
+    [
+     "pakai *blusher*.",
+     2
+    ],
+    [
+     "Haa, faham.",
+     2
+    ],
+    [
+     "Haa, tak sempat",
+     6
+    ],
+    [
+     "dah pakai blusher.",
+     3
+    ],
+    [
+     "Ya, *penat nak jawab*",
+     4
+    ],
+    [
+     "kenapa pucat hari ni, kan?",
+     5
+    ],
+    [
+     "Ya, macam tu.",
+     3
+    ],
+    [
+     "Okay, lepas tu",
+     3
+    ],
+    [
+     "KS pakai *blusher*.",
+     3
+    ],
+    [
+     "Lepas tu KS nak *simple*,",
+     5
+    ],
+    [
+     "pakai foundation.",
+     2
+    ],
+    [
+     "Okay, terus je *dab*.",
+     4
+    ],
+    [
+     "Okay, lepas tu",
+     3
+    ],
+    [
+     "pakai *lipstick*.",
+     2
+    ],
+    [
+     "*Siap*.",
+     1
+    ],
+    [
+     "Siap, *dah tak lambat dah*.",
+     5
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 6632.75,
+   "out": 6659.05,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     666,
+     1184,
+     27,
+     40
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.0
+   },
+   "captions": [
+    [
+     "Bila balik *sebulan sekali*,",
+     4
+    ],
+    [
+     "sebulan dua kali,",
+     3
+    ],
+    [
+     "sekali dia tengok",
+     3
+    ],
+    [
+     "mak dia muka macam,",
+     4
+    ],
+    [
+     "\"Kenapa mak macam *pucat* muka?\"",
+     5
+    ],
+    [
+     "Padahal memang",
+     2
+    ],
+    [
+     "biasalah macam tu.",
+     3
+    ],
+    [
+     "Yang tak",
+     3
+    ],
+    [
+     "balik banyak kali kan?",
+     4
+    ],
+    [
+     "Macam itulah.",
+     2
+    ],
+    [
+     "Jadi, sebab itulah",
+     3
+    ],
+    [
+     "kita ni tak naklah",
+     4
+    ],
+    [
+     "*anak kita susah*.",
+     3
+    ],
+    [
+     "Dia orang pun",
+     3
+    ],
+    [
+     "keluar bekerja, ada keluarga.",
+     4
+    ],
+    [
+     "Jadi, kita amalkanlah",
+     3
+    ],
+    [
+     "foundation yang macam ni.",
+     4
+    ],
+    [
+     "Jadi, anak tengok,",
+     3
+    ],
+    [
+     "\"Kenapa muka mak",
+     3
+    ],
+    [
+     "*balik berseri*?\"",
+     2
+    ],
+    [
+     "*Balik je berseri*.",
+     3
+    ]
+   ],
+   "xf": 0
+  }
+ ]
+}

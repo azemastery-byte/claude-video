@@ -1,0 +1,76 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins,82,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,3.6,1.4,2,40,40,620,1
+Style: Head,Poppins,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,4.2,1.6,8,60,60,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.12,Cap,,0,0,0,,KS, kenapa KS
+Dialogue: 0,0:00:01.12,0:00:02.24,Cap,,0,0,0,,pakai {\c&H00E1FF&}blusher{\c&HFFFFFF&} ni tau?
+Dialogue: 0,0:00:02.24,0:00:03.86,Cap,,0,0,0,,KS ada {\c&H00E1FF&}sejarah{\c&HFFFFFF&} tau, Dayah.
+Dialogue: 0,0:00:03.86,0:00:05.28,Cap,,0,0,0,,Haa, sejarah.
+Dialogue: 0,0:00:05.28,0:00:06.80,Cap,,0,0,0,,Kita cerita sejarah.
+Dialogue: 0,0:00:06.80,0:00:08.00,Cap,,0,0,0,,Boleh.
+Dialogue: 0,0:00:08.00,0:00:12.74,Cap,,0,0,0,,Okay, dulu bila pergi kerja,
+Dialogue: 0,0:00:12.74,0:00:14.26,Cap,,0,0,0,,KS dulu {\c&H00E1FF&}nurse{\c&HFFFFFF&} tau,
+Dialogue: 0,0:00:14.26,0:00:14.94,Cap,,0,0,0,,{\c&H00E1FF&}staff nurse{\c&HFFFFFF&}.
+Dialogue: 0,0:00:14.94,0:00:16.78,Cap,,0,0,0,,Okay, KS dulu staff nurse.
+Dialogue: 0,0:00:16.78,0:00:18.02,Cap,,0,0,0,,Kita ni bila kerja,
+Dialogue: 0,0:00:18.02,0:00:19.12,Cap,,0,0,0,,kan biasa kita memang
+Dialogue: 0,0:00:19.12,0:00:20.82,Cap,,0,0,0,,bersiap macam ni lah.
+Dialogue: 0,0:00:20.82,0:00:22.34,Cap,,0,0,0,,Satu hari tu KS {\c&H00E1FF&}lambat{\c&HFFFFFF&}.
+Dialogue: 0,0:00:22.34,0:00:23.46,Cap,,0,0,0,,Okay, bila lambat,
+Dialogue: 0,0:00:23.46,0:00:24.36,Cap,,0,0,0,,kita dah tak sempat
+Dialogue: 0,0:00:24.36,0:00:25.64,Cap,,0,0,0,,dah nak bersiap.
+Dialogue: 0,0:00:25.64,0:00:26.10,Cap,,0,0,0,,Haa, betul.
+Dialogue: 0,0:00:26.10,0:00:27.68,Cap,,0,0,0,,Okay, jadi bila KS pakai
+Dialogue: 0,0:00:27.68,0:00:28.66,Cap,,0,0,0,,{\c&H00E1FF&}foundation sahaja{\c&HFFFFFF&},
+Dialogue: 0,0:00:28.66,0:00:29.32,Cap,,0,0,0,,orang {\c&H00E1FF&}tegur{\c&HFFFFFF&}.
+Dialogue: 0,0:00:29.32,0:00:30.16,Cap,,0,0,0,,"Eh, kenapa muka
+Dialogue: 0,0:00:30.16,0:00:30.92,Cap,,0,0,0,,{\c&H00E1FF&}pucat{\c&HFFFFFF&} hari ni?
+Dialogue: 0,0:00:30.92,0:00:32.36,Cap,,0,0,0,,Kenapa muka {\c&H00E1FF&}pucat{\c&HFFFFFF&} hari ni?"
+Dialogue: 0,0:00:32.36,0:00:33.26,Cap,,0,0,0,,Haa, itulah punca
+Dialogue: 0,0:00:33.26,0:00:33.94,Cap,,0,0,0,,pakai {\c&H00E1FF&}blusher{\c&HFFFFFF&}.
+Dialogue: 0,0:00:33.94,0:00:34.96,Cap,,0,0,0,,Haa, faham.
+Dialogue: 0,0:00:34.96,0:00:36.48,Cap,,0,0,0,,Haa, tak sempat
+Dialogue: 0,0:00:36.48,0:00:37.20,Cap,,0,0,0,,dah pakai blusher.
+Dialogue: 0,0:00:37.20,0:00:38.40,Cap,,0,0,0,,Ya, {\c&H00E1FF&}penat nak jawab{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.40,0:00:39.82,Cap,,0,0,0,,kenapa pucat hari ni, kan?
+Dialogue: 0,0:00:39.82,0:00:40.76,Cap,,0,0,0,,Ya, macam tu.
+Dialogue: 0,0:00:40.76,0:00:41.78,Cap,,0,0,0,,Okay, lepas tu
+Dialogue: 0,0:00:41.78,0:00:42.66,Cap,,0,0,0,,KS pakai {\c&H00E1FF&}blusher{\c&HFFFFFF&}.
+Dialogue: 0,0:00:42.66,0:00:43.98,Cap,,0,0,0,,Lepas tu KS nak {\c&H00E1FF&}simple{\c&HFFFFFF&},
+Dialogue: 0,0:00:43.98,0:00:45.16,Cap,,0,0,0,,pakai foundation.
+Dialogue: 0,0:00:45.16,0:00:46.38,Cap,,0,0,0,,Okay, terus je {\c&H00E1FF&}dab{\c&HFFFFFF&}.
+Dialogue: 0,0:00:46.38,0:00:47.04,Cap,,0,0,0,,Okay, lepas tu
+Dialogue: 0,0:00:47.04,0:00:48.08,Cap,,0,0,0,,pakai {\c&H00E1FF&}lipstick{\c&HFFFFFF&}.
+Dialogue: 0,0:00:48.08,0:00:50.10,Cap,,0,0,0,,{\c&H00E1FF&}Siap{\c&HFFFFFF&}.
+Dialogue: 0,0:00:50.10,0:00:51.40,Cap,,0,0,0,,Siap, {\c&H00E1FF&}dah tak lambat dah{\c&HFFFFFF&}.
+Dialogue: 0,0:00:51.40,0:00:53.00,Cap,,0,0,0,,Bila balik {\c&H00E1FF&}sebulan sekali{\c&HFFFFFF&},
+Dialogue: 0,0:00:53.00,0:00:53.66,Cap,,0,0,0,,sebulan dua kali,
+Dialogue: 0,0:00:53.66,0:00:54.58,Cap,,0,0,0,,sekali dia tengok
+Dialogue: 0,0:00:54.58,0:00:55.42,Cap,,0,0,0,,mak dia muka macam,
+Dialogue: 0,0:00:55.42,0:00:57.32,Cap,,0,0,0,,"Kenapa mak macam {\c&H00E1FF&}pucat{\c&HFFFFFF&} muka?"
+Dialogue: 0,0:00:57.32,0:00:58.00,Cap,,0,0,0,,Padahal memang
+Dialogue: 0,0:00:58.00,0:00:58.94,Cap,,0,0,0,,biasalah macam tu.
+Dialogue: 0,0:00:58.94,0:00:59.68,Cap,,0,0,0,,Yang tak
+Dialogue: 0,0:00:59.68,0:01:00.64,Cap,,0,0,0,,balik banyak kali kan?
+Dialogue: 0,0:01:00.64,0:01:02.70,Cap,,0,0,0,,Macam itulah.
+Dialogue: 0,0:01:02.70,0:01:03.94,Cap,,0,0,0,,Jadi, sebab itulah
+Dialogue: 0,0:01:03.94,0:01:04.98,Cap,,0,0,0,,kita ni tak naklah
+Dialogue: 0,0:01:04.98,0:01:06.20,Cap,,0,0,0,,{\c&H00E1FF&}anak kita susah{\c&HFFFFFF&}.
+Dialogue: 0,0:01:06.20,0:01:06.88,Cap,,0,0,0,,Dia orang pun
+Dialogue: 0,0:01:06.88,0:01:10.32,Cap,,0,0,0,,keluar bekerja, ada keluarga.
+Dialogue: 0,0:01:10.32,0:01:11.80,Cap,,0,0,0,,Jadi, kita amalkanlah
+Dialogue: 0,0:01:11.80,0:01:13.40,Cap,,0,0,0,,foundation yang macam ni.
+Dialogue: 0,0:01:13.40,0:01:14.52,Cap,,0,0,0,,Jadi, anak tengok,
+Dialogue: 0,0:01:14.52,0:01:15.56,Cap,,0,0,0,,"Kenapa muka mak
+Dialogue: 0,0:01:15.56,0:01:16.42,Cap,,0,0,0,,{\c&H00E1FF&}balik berseri{\c&HFFFFFF&}?"
+Dialogue: 0,0:01:16.42,0:01:18.40,Cap,,0,0,0,,{\c&H00E1FF&}Balik je berseri{\c&HFFFFFF&}.
