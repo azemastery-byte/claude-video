@@ -1,0 +1,273 @@
+{
+ "xfade": 0.25,
+ "outro_hold": 0.7,
+ "overlay": "/home/user/media2/design/k06_banner.png",
+ "blocks": [
+  {
+   "in": 3254.15,
+   "out": 3281.5,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Untuk akak yang kulit",
+     4
+    ],
+    [
+     "*sawo matang* macam saya,",
+     4
+    ],
+    [
+     "geng-geng yang",
+     3
+    ],
+    [
+     "sawo matang,",
+     2
+    ],
+    [
+     "*jangan risau*.",
+     2
+    ],
+    [
+     "Pakai je",
+     2
+    ],
+    [
+     "foundation kita ni,",
+     3
+    ],
+    [
+     "yang ni adalah",
+     3
+    ],
+    [
+     "*code colour 02*.",
+     3
+    ],
+    [
+     "Nampak tak?",
+     2
+    ],
+    [
+     "Dia *creamy* kan?",
+     3
+    ],
+    [
+     "Sangat-sangat *creamy*.",
+     3
+    ],
+    [
+     "Ambil *sikit* sahaja.",
+     3
+    ],
+    [
+     "Lepas tu akak",
+     3
+    ],
+    [
+     "boleh terus.",
+     2
+    ],
+    [
+     "Haa, okay.",
+     2
+    ],
+    [
+     "Boleh terus *ratakan*.",
+     3
+    ],
+    [
+     "Pakai *jari* sahaja.",
+     3
+    ],
+    [
+     "Nampak tak?",
+     2
+    ],
+    [
+     "Haa, ada nampak",
+     3
+    ],
+    [
+     "*bercapuk* tak?",
+     2
+    ],
+    [
+     "*Tidak*, akak-akak.",
+     3
+    ],
+    [
+     "*Sangat-sangat mudah*.",
+     3
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 3286.3,
+   "out": 3317.72,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     666,
+     1184,
+     27,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.0
+   },
+   "captions": [
+    [
+     "Ini kalau nak pergi",
+     4
+    ],
+    [
+     "*raya* ni, akak,",
+     3
+    ],
+    [
+     "*kejap je dah siap*.",
+     4
+    ],
+    [
+     "Ya, Dayah. Lagi satu,",
+     4
+    ],
+    [
+     "kalau *pagi raya* tu",
+     4
+    ],
+    [
+     "kita *ramai tetamu*, Dayah.",
+     4
+    ],
+    [
+     "Ya.",
+     1
+    ],
+    [
+     "Kadang-kadang tak sempat",
+     4
+    ],
+    [
+     "nak *bersiap*",
+     2
+    ],
+    [
+     "sebab kita sibuk",
+     3
+    ],
+    [
+     "*memasak* kat dapur.",
+     3
+    ],
+    [
+     "Ya, time tu lah",
+     4
+    ],
+    [
+     "*tetamu datang*",
+     2
+    ],
+    [
+     "tak bagitahu.",
+     2
+    ],
+    [
+     "Ya, *salam ketiga* je",
+     4
+    ],
+    [
+     "kita boleh *siap*.",
+     3
+    ],
+    [
+     "Kejap, kejap, kejap.",
+     3
+    ],
+    [
+     "Cukup *tiga kali salam*, ya.",
+     5
+    ],
+    [
+     "Boleh sambil dekat pintu.",
+     4
+    ],
+    [
+     "Sambil-sambil berjalan,",
+     3
+    ],
+    [
+     "boleh sambil",
+     2
+    ],
+    [
+     "*sapu foundation*.",
+     2
+    ],
+    [
+     "Tinggal pakai",
+     2
+    ],
+    [
+     "*lipstick* je.",
+     2
+    ],
+    [
+     "*Salam ketiga*, okay,",
+     3
+    ],
+    [
+     "kita *dah siap dah*!",
+     4
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 3320.72,
+   "out": 3326.0,
+   "frame": {
+    "mode": "static",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ]
+   },
+   "captions": [
+    [
+     "Dah boleh tutup dah",
+     4
+    ],
+    [
+     "segala *pori-pori* saya,",
+     4
+    ],
+    [
+     "boleh tutup",
+     2
+    ],
+    [
+     "*parut-parut jerawat*.",
+     3
+    ]
+   ],
+   "xf": 0
+  }
+ ]
+}
