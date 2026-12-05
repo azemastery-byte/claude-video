@@ -1,0 +1,250 @@
+{
+ "xfade": 0.25,
+ "outro_hold": 0.7,
+ "cap_mv": 620,
+ "overlay": "/home/user/media3/design/p03_banner.png",
+ "blocks": [
+  {
+   "in": 8461.45,
+   "out": 8517.3,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Biasanya kalau *founder-founder* ni",
+     6
+    ],
+    [
+     "memang tak lari daripada",
+     4
+    ],
+    [
+     "pergi apa?",
+     2
+    ],
+    [
+     "Pergi apa tu dipanggil?",
+     4
+    ],
+    [
+     "*Spa*.",
+     1
+    ],
+    [
+     "Pergi spa.",
+     2
+    ],
+    [
+     "*Klinik estetik*.",
+     2
+    ],
+    [
+     "Yes, kat situ.",
+     3
+    ],
+    [
+     "Okay.",
+     1
+    ],
+    [
+     "Abang Pijam sebagai *suami*,",
+     4
+    ],
+    [
+     "sebagai orang yang sentiasa",
+     4
+    ],
+    [
+     "berada di sisi Kak Sha.",
+     5
+    ],
+    [
+     "Sepanjang kahwin ni,",
+     5
+    ],
+    [
+     "Kak Sha pernah pergi",
+     4
+    ],
+    [
+     "*sekali sahaja*.",
+     2
+    ],
+    [
+     "Betul.",
+     1
+    ],
+    [
+     "Tahun sebelum *PKP* rasanya",
+     4
+    ],
+    [
+     "kat situ.",
+     2
+    ],
+    [
+     "Haa, sebelum PKP.",
+     3
+    ],
+    [
+     "Itu pun nak test,",
+     4
+    ],
+    [
+     "nak *support kawan*.",
+     3
+    ],
+    [
+     "Selepas tu *tak pernah pergi*.",
+     5
+    ],
+    [
+     "Dan orang *tak percaya* tau.",
+     5
+    ],
+    [
+     "Orang ingatkan kalau orang",
+     4
+    ],
+    [
+     "pernah jumpa Kak Sha depan-depan,",
+     6
+    ],
+    [
+     "mesti dia cakap,",
+     3
+    ],
+    [
+     "\"Ini memang sebulan,",
+     3
+    ],
+    [
+     "dua, tiga kali pergi *spa*.\"",
+     6
+    ],
+    [
+     "Tapi tak.",
+     2
+    ],
+    [
+     "Kak Sha *100%*",
+     4
+    ],
+    [
+     "*pakai produk sendiri*.",
+     3
+    ],
+    [
+     "Betul tak?",
+     2
+    ],
+    [
+     "Betul.",
+     1
+    ],
+    [
+     "Kat situ.",
+     2
+    ],
+    [
+     "Dan kalau buat *spot check*,",
+     5
+    ],
+    [
+     "tengok kat *handbag* Kak Sha,",
+     5
+    ],
+    [
+     "memang *penuh dengan produk sendiri*.",
+     5
+    ],
+    [
+     "Betul.",
+     1
+    ],
+    [
+     "Haa,",
+     3
+    ],
+    [
+     "maksudnya pun,",
+     2
+    ],
+    [
+     "kita *bukan setakat kita jual*,",
+     5
+    ],
+    [
+     "*tapi kita pakai*.",
+     3
+    ],
+    [
+     "Benda tu *jarang* tau.",
+     4
+    ],
+    [
+     "Benda tu jarang.",
+     3
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 8530.15,
+   "out": 8542.62,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     666,
+     1184,
+     27,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.0
+   },
+   "captions": [
+    [
+     "Tapi macam KS,",
+     3
+    ],
+    [
+     "KS *tak comfort* kan.",
+     4
+    ],
+    [
+     "KS rasa macam *segan*,",
+     4
+    ],
+    [
+     "macam itulah.",
+     2
+    ],
+    [
+     "So KS *bergantung*",
+     3
+    ],
+    [
+     "dengan *produk-produk*",
+     3
+    ],
+    [
+     "yang *Zafesha keluarkan*.",
+     3
+    ]
+   ],
+   "xf": 0
+  }
+ ]
+}
