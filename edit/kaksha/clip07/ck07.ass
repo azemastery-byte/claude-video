@@ -1,0 +1,60 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins,82,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,3.6,1.4,2,40,40,500,1
+Style: Head,Poppins,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,4.2,1.6,8,60,60,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.32,Cap,,0,0,0,,{\c&H00E1FF&}Pagi-pagi raya{\c&HFFFFFF&} tu kan,
+Dialogue: 0,0:00:01.32,0:00:02.02,Cap,,0,0,0,,berapa tu
+Dialogue: 0,0:00:02.02,0:00:03.42,Cap,,0,0,0,,{\c&H00E1FF&}berpeluh-peluh{\c&HFFFFFF&} kat dapur
+Dialogue: 0,0:00:03.42,0:00:05.80,Cap,,0,0,0,,masak {\c&H00E1FF&}rendang{\c&HFFFFFF&}, apa tu,
+Dialogue: 0,0:00:05.80,0:00:07.66,Cap,,0,0,0,,buat air dan sebagainya, tengok.
+Dialogue: 0,0:00:07.66,0:00:09.60,Cap,,0,0,0,,Ya. Ni, Dayah,
+Dialogue: 0,0:00:09.60,0:00:10.64,Cap,,0,0,0,,{\c&H00E1FF&}rebus ketupat{\c&HFFFFFF&}.
+Dialogue: 0,0:00:10.64,0:00:13.18,Cap,,0,0,0,,Haa, rebus ketupat. {\c&H00E1FF&}Lama{\c&HFFFFFF&}.
+Dialogue: 0,0:00:13.18,0:00:14.52,Cap,,0,0,0,,Saya paling {\c&H00E1FF&}malas{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.52,0:00:15.76,Cap,,0,0,0,,sebab tu lah nak {\c&H00E1FF&}menunggu{\c&HFFFFFF&}.
+Dialogue: 0,0:00:15.76,0:00:17.28,Cap,,0,0,0,,Haa, saya rela
+Dialogue: 0,0:00:17.28,0:00:18.30,Cap,,0,0,0,,{\c&H00E1FF&}potong bawang{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.30,0:00:19.40,Cap,,0,0,0,,daripada {\c&H00E1FF&}menunggu ketupat{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.40,0:00:20.80,Cap,,0,0,0,,sebab tak habis-habis rasanya.
+Dialogue: 0,0:00:20.80,0:00:21.82,Cap,,0,0,0,,Haa, okay.
+Dialogue: 0,0:00:21.82,0:00:22.88,Cap,,0,0,0,,So, nampak tak?
+Dialogue: 0,0:00:22.88,0:00:24.62,Cap,,0,0,0,,Dia punya {\c&H00E1FF&}stay{\c&HFFFFFF&} tu, akak.
+Dialogue: 0,0:00:24.62,0:00:25.20,Cap,,0,0,0,,Nampak tak?
+Dialogue: 0,0:00:25.20,0:00:26.26,Cap,,0,0,0,,{\c&H00E1FF&}Tak lari{\c&HFFFFFF&} pun, akak,
+Dialogue: 0,0:00:26.26,0:00:27.50,Cap,,0,0,0,,walaupun kita {\c&H00E1FF&}berpeluh{\c&HFFFFFF&}.
+Dialogue: 0,0:00:27.50,0:00:28.74,Cap,,0,0,0,,So, bayangkanlah
+Dialogue: 0,0:00:28.74,0:00:29.92,Cap,,0,0,0,,ini {\c&H00E1FF&}peluh-peluh{\c&HFFFFFF&} akak
+Dialogue: 0,0:00:29.92,0:00:31.33,Cap,,0,0,0,,masa {\c&H00E1FF&}raya{\c&HFFFFFF&} nanti.
+Dialogue: 0,0:00:31.33,0:00:32.85,Cap,,0,0,0,,So, akak tengok eh,
+Dialogue: 0,0:00:32.85,0:00:34.45,Cap,,0,0,0,,tengah {\c&H00E1FF&}berpeluh-peluh{\c&HFFFFFF&} tu,
+Dialogue: 0,0:00:34.45,0:00:35.73,Cap,,0,0,0,,akak {\c&H00E1FF&}lap je{\c&HFFFFFF&}.
+Dialogue: 0,0:00:35.73,0:00:36.97,Cap,,0,0,0,,Okay, tiba-tiba ada
+Dialogue: 0,0:00:36.97,0:00:37.79,Cap,,0,0,0,,{\c&H00E1FF&}tetamu{\c&HFFFFFF&} kata,
+Dialogue: 0,0:00:37.79,0:00:38.65,Cap,,0,0,0,,"{\c&H00E1FF&}Assalamualaikum{\c&HFFFFFF&},
+Dialogue: 0,0:00:38.65,0:00:40.13,Cap,,0,0,0,,kami datang nak raya!"
+Dialogue: 0,0:00:40.13,0:00:41.95,Cap,,0,0,0,,{\c&H00E1FF&}Lap je{\c&HFFFFFF&} akak peluh tu.
+Dialogue: 0,0:00:41.95,0:00:44.55,Cap,,0,0,0,,Lap je peluh akak tu, kan.
+Dialogue: 0,0:00:44.55,0:00:46.21,Cap,,0,0,0,,Okay, cakap dengan dia,
+Dialogue: 0,0:00:46.21,0:00:47.07,Cap,,0,0,0,,"{\c&H00E1FF&}Tiga salam{\c&HFFFFFF&} baru
+Dialogue: 0,0:00:47.07,0:00:48.31,Cap,,0,0,0,,saya keluar."
+Dialogue: 0,0:00:48.31,0:00:49.97,Cap,,0,0,0,,Okay, dah lap-lap tu,
+Dialogue: 0,0:00:49.97,0:00:50.49,Cap,,0,0,0,,nampak tak?
+Dialogue: 0,0:00:50.49,0:00:51.37,Cap,,0,0,0,,Foundation kita
+Dialogue: 0,0:00:51.37,0:00:52.87,Cap,,0,0,0,,{\c&H00E1FF&}masih lagi stay{\c&HFFFFFF&},
+Dialogue: 0,0:00:52.87,0:00:53.95,Cap,,0,0,0,,akak-akak.
+Dialogue: 0,0:00:53.95,0:00:55.25,Cap,,0,0,0,,Sangat-sangat {\c&H00E1FF&}mudah{\c&HFFFFFF&},
+Dialogue: 0,0:00:55.25,0:00:56.79,Cap,,0,0,0,,sangat-sangat {\c&H00E1FF&}senang{\c&HFFFFFF&}.
+Dialogue: 0,0:00:56.79,0:00:58.03,Cap,,0,0,0,,Mak-mak, akak-akak
+Dialogue: 0,0:00:58.03,0:00:58.83,Cap,,0,0,0,,yang duduk {\c&H00E1FF&}dapur{\c&HFFFFFF&}
+Dialogue: 0,0:00:58.83,0:00:59.69,Cap,,0,0,0,,{\c&H00E1FF&}pagi-pagi raya{\c&HFFFFFF&} tu,
+Dialogue: 0,0:00:59.69,0:01:01.75,Cap,,0,0,0,,{\c&H00E1FF&}pakai foundation ni dulu{\c&HFFFFFF&}.

@@ -1,0 +1,229 @@
+{
+ "xfade": 0.25,
+ "outro_hold": 0.7,
+ "overlay": "/home/user/media2/design/k07_banner.png",
+ "blocks": [
+  {
+   "in": 4569.72,
+   "out": 4601.05,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "*Pagi-pagi raya* tu kan,",
+     5
+    ],
+    [
+     "berapa tu",
+     2
+    ],
+    [
+     "*berpeluh-peluh* kat dapur",
+     4
+    ],
+    [
+     "masak *rendang*, apa tu,",
+     4
+    ],
+    [
+     "buat air dan sebagainya, tengok.",
+     5
+    ],
+    [
+     "Ya. Ni, Dayah,",
+     3
+    ],
+    [
+     "*rebus ketupat*.",
+     2
+    ],
+    [
+     "Haa, rebus ketupat. *Lama*.",
+     4
+    ],
+    [
+     "Saya paling *malas*",
+     3
+    ],
+    [
+     "sebab tu lah nak *menunggu*.",
+     5
+    ],
+    [
+     "Haa, saya rela",
+     3
+    ],
+    [
+     "*potong bawang*",
+     2
+    ],
+    [
+     "daripada *menunggu ketupat*",
+     3
+    ],
+    [
+     "sebab tak habis-habis rasanya.",
+     5
+    ],
+    [
+     "Haa, okay.",
+     2
+    ],
+    [
+     "So, nampak tak?",
+     3
+    ],
+    [
+     "Dia punya *stay* tu, akak.",
+     5
+    ],
+    [
+     "Nampak tak?",
+     2
+    ],
+    [
+     "*Tak lari* pun, akak,",
+     3
+    ],
+    [
+     "walaupun kita *berpeluh*.",
+     3
+    ],
+    [
+     "So, bayangkanlah",
+     2
+    ],
+    [
+     "ini *peluh-peluh* akak",
+     4
+    ],
+    [
+     "masa *raya* nanti.",
+     3
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 4645.56,
+   "out": 4675.28,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     666,
+     1184,
+     27,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.0
+   },
+   "captions": [
+    [
+     "So, akak tengok eh,",
+     4
+    ],
+    [
+     "tengah *berpeluh-peluh* tu,",
+     4
+    ],
+    [
+     "akak *lap je*.",
+     3
+    ],
+    [
+     "Okay, tiba-tiba ada",
+     5
+    ],
+    [
+     "*tetamu* kata,",
+     2
+    ],
+    [
+     "\"*Assalamualaikum*,",
+     1
+    ],
+    [
+     "kami datang nak raya!\"",
+     4
+    ],
+    [
+     "*Lap je* akak peluh tu.",
+     5
+    ],
+    [
+     "Lap je peluh akak tu, kan.",
+     6
+    ],
+    [
+     "Okay, cakap dengan dia,",
+     4
+    ],
+    [
+     "\"*Tiga salam* baru",
+     3
+    ],
+    [
+     "saya keluar.\"",
+     2
+    ],
+    [
+     "Okay, dah lap-lap tu,",
+     5
+    ],
+    [
+     "nampak tak?",
+     2
+    ],
+    [
+     "Foundation kita",
+     2
+    ],
+    [
+     "*masih lagi stay*,",
+     3
+    ],
+    [
+     "akak-akak.",
+     2
+    ],
+    [
+     "Sangat-sangat *mudah*,",
+     3
+    ],
+    [
+     "sangat-sangat *senang*.",
+     3
+    ],
+    [
+     "Mak-mak, akak-akak",
+     4
+    ],
+    [
+     "yang duduk *dapur*",
+     3
+    ],
+    [
+     "*pagi-pagi raya* tu,",
+     4
+    ],
+    [
+     "*pakai foundation ni dulu*.",
+     4
+    ]
+   ],
+   "xf": 0
+  }
+ ]
+}
