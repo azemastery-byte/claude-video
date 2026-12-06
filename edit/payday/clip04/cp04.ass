@@ -1,0 +1,59 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins,82,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,3.6,1.4,2,40,40,620,1
+Style: Head,Poppins,84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,1,0,0,0,100,100,0,0,1,4.2,1.6,8,60,60,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.68,Cap,,0,0,0,,Ni kita punya {\c&H00E1FF&}big boss{\c&HFFFFFF&}.
+Dialogue: 0,0:00:02.68,0:00:04.46,Cap,,0,0,0,,Nampak tak?
+Dialogue: 0,0:00:04.46,0:00:06.00,Cap,,0,0,0,,Umur berapa umur?
+Dialogue: 0,0:00:06.00,0:00:09.88,Cap,,0,0,0,,Abang Pijam umur dah {\c&H00E1FF&}47{\c&HFFFFFF&}, ya?
+Dialogue: 0,0:00:09.88,0:00:11.16,Cap,,0,0,0,,Tak apalah kan?
+Dialogue: 0,0:00:11.16,0:00:12.28,Cap,,0,0,0,,47.
+Dialogue: 0,0:00:12.28,0:00:13.26,Cap,,0,0,0,,Baru boleh rasa
+Dialogue: 0,0:00:13.26,0:00:14.44,Cap,,0,0,0,,pakai {\c&H00E1FF&}foundation{\c&HFFFFFF&}, ya.
+Dialogue: 0,0:00:14.44,0:00:16.66,Cap,,0,0,0,,Dulu pakai {\c&H00E1FF&}masa kahwin{\c&HFFFFFF&}.
+Dialogue: 0,0:00:16.66,0:00:17.72,Cap,,0,0,0,,Betul tak, Abang Pijam?
+Dialogue: 0,0:00:17.72,0:00:18.06,Cap,,0,0,0,,Betul tak?
+Dialogue: 0,0:00:18.06,0:00:19.37,Cap,,0,0,0,,{\c&H00E1FF&}Pertama dan terakhir{\c&HFFFFFF&}.
+Dialogue: 0,0:00:19.37,0:00:20.29,Cap,,0,0,0,,Okey, rasa macam
+Dialogue: 0,0:00:20.29,0:00:21.23,Cap,,0,0,0,,pakai {\c&H00E1FF&}bedak{\c&HFFFFFF&} tak?
+Dialogue: 0,0:00:21.23,0:00:22.11,Cap,,0,0,0,,Okey.
+Dialogue: 0,0:00:22.11,0:00:23.47,Cap,,0,0,0,,Rasanya?
+Dialogue: 0,0:00:23.47,0:00:25.01,Cap,,0,0,0,,Tak, you rasa pakai macam
+Dialogue: 0,0:00:25.01,0:00:26.75,Cap,,0,0,0,,ada pakai {\c&H00E1FF&}something{\c&HFFFFFF&} ke kat muka?
+Dialogue: 0,0:00:26.75,0:00:27.96,Cap,,0,0,0,,"{\c&H00E1FF&}Tak{\c&HFFFFFF&}." Haa, okey.
+Dialogue: 0,0:00:27.96,0:00:29.26,Cap,,0,0,0,,Ini kulit Abang Pijam tau.
+Dialogue: 0,0:00:29.26,0:00:30.24,Cap,,0,0,0,,Okay, ini {\c&H00E1FF&}tak pakai{\c&HFFFFFF&}.
+Dialogue: 0,0:00:30.24,0:00:30.70,Cap,,0,0,0,,Nampak?
+Dialogue: 0,0:00:30.70,0:00:31.38,Cap,,0,0,0,,Abang Pijam pun ada
+Dialogue: 0,0:00:31.38,0:00:32.28,Cap,,0,0,0,,{\c&H00E1FF&}pori-pori{\c&HFFFFFF&} juga.
+Dialogue: 0,0:00:32.28,0:00:34.32,Cap,,0,0,0,,Okay, ini {\c&H00E1FF&}pakai{\c&HFFFFFF&}.
+Dialogue: 0,0:00:34.32,0:00:35.26,Cap,,0,0,0,,Okay, nampak tak?
+Dialogue: 0,0:00:35.26,0:00:36.56,Cap,,0,0,0,,Dia {\c&H00E1FF&}tak comot{\c&HFFFFFF&} pun.
+Dialogue: 0,0:00:36.56,0:00:38.04,Cap,,0,0,0,,Okay, kita tahu kan
+Dialogue: 0,0:00:38.04,0:00:38.92,Cap,,0,0,0,,kulit lelaki ni…
+Dialogue: 0,0:00:38.92,0:00:39.54,Cap,,0,0,0,,Turun sikit.
+Dialogue: 0,0:00:39.54,0:00:41.12,Cap,,0,0,0,,Tunduk sikit badan.
+Dialogue: 0,0:00:41.12,0:00:43.20,Cap,,0,0,0,,Okay, stop.
+Dialogue: 0,0:00:43.20,0:00:44.34,Cap,,0,0,0,,Okay, kita tahu
+Dialogue: 0,0:00:44.34,0:00:45.30,Cap,,0,0,0,,kulit lelaki ni
+Dialogue: 0,0:00:45.30,0:00:46.60,Cap,,0,0,0,,{\c&H00E1FF&}kasar sikit{\c&HFFFFFF&} daripada
+Dialogue: 0,0:00:46.60,0:00:47.60,Cap,,0,0,0,,kulit perempuan kan?
+Dialogue: 0,0:00:47.60,0:00:48.32,Cap,,0,0,0,,Okay, nampak?
+Dialogue: 0,0:00:48.32,0:00:50.68,Cap,,0,0,0,,Dia jadi {\c&H00E1FF&}rata{\c&HFFFFFF&} je, nampak?
+Dialogue: 0,0:00:50.68,0:00:53.32,Cap,,0,0,0,,Okay, sebelah ni {\c&H00E1FF&}tak pakai{\c&HFFFFFF&}.
+Dialogue: 0,0:00:53.32,0:00:55.68,Cap,,0,0,0,,Nampak? Kulit lelaki kan?
+Dialogue: 0,0:00:55.68,0:00:57.96,Cap,,0,0,0,,Sebelah, {\c&H00E1FF&}pakai{\c&HFFFFFF&}.
+Dialogue: 0,0:00:57.96,0:00:59.26,Cap,,0,0,0,,Dia {\c&H00E1FF&}tak nampak pelik{\c&HFFFFFF&} pun
+Dialogue: 0,0:00:59.26,0:01:00.16,Cap,,0,0,0,,kalau lelaki pakai.
+Dialogue: 0,0:01:00.16,0:01:01.50,Cap,,0,0,0,,Sebab tu kalau pergi {\c&H00E1FF&}masjid{\c&HFFFFFF&},
+Dialogue: 0,0:01:01.50,0:01:03.21,Cap,,0,0,0,,{\c&H00E1FF&}eloklah pakai{\c&HFFFFFF&}.

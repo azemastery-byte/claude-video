@@ -1,0 +1,245 @@
+{
+ "xfade": 0.25,
+ "outro_hold": 0.7,
+ "cap_mv": 620,
+ "overlay": "/home/user/media3/design/p04_banner.png",
+ "blocks": [
+  {
+   "in": 7291.05,
+   "out": 7310.42,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Ni kita punya *big boss*.",
+     8
+    ],
+    [
+     "Nampak tak?",
+     2
+    ],
+    [
+     "Umur berapa umur?",
+     3
+    ],
+    [
+     "Abang Pijam umur dah *47*, ya?",
+     6
+    ],
+    [
+     "Tak apalah kan?",
+     3
+    ],
+    [
+     "47.",
+     1
+    ],
+    [
+     "Baru boleh rasa",
+     3
+    ],
+    [
+     "pakai *foundation*, ya.",
+     3
+    ],
+    [
+     "Dulu pakai *masa kahwin*.",
+     4
+    ],
+    [
+     "Betul tak, Abang Pijam?",
+     4
+    ],
+    [
+     "Betul tak?",
+     2
+    ],
+    [
+     "*Pertama dan terakhir*.",
+     3
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 7399.74,
+   "out": 7408.33,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Okey, rasa macam",
+     3
+    ],
+    [
+     "pakai *bedak* tak?",
+     3
+    ],
+    [
+     "Okey.",
+     1
+    ],
+    [
+     "Rasanya?",
+     1
+    ],
+    [
+     "Tak, you rasa pakai macam",
+     5
+    ],
+    [
+     "ada pakai *something* ke kat muka?",
+     5
+    ],
+    [
+     "\"*Tak*.\" Haa, okey.",
+     2
+    ]
+   ],
+   "xf": 0
+  },
+  {
+   "in": 7420.45,
+   "out": 7455.0,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Ini kulit Abang Pijam tau.",
+     5
+    ],
+    [
+     "Okay, ini *tak pakai*.",
+     4
+    ],
+    [
+     "Nampak?",
+     1
+    ],
+    [
+     "Abang Pijam pun ada",
+     4
+    ],
+    [
+     "*pori-pori* juga.",
+     3
+    ],
+    [
+     "Okay, ini *pakai*.",
+     3
+    ],
+    [
+     "Okay, nampak tak?",
+     3
+    ],
+    [
+     "Dia *tak comot* pun.",
+     4
+    ],
+    [
+     "Okay, kita tahu kan",
+     4
+    ],
+    [
+     "kulit lelaki ni\u2026",
+     3
+    ],
+    [
+     "Turun sikit.",
+     2
+    ],
+    [
+     "Tunduk sikit badan.",
+     4
+    ],
+    [
+     "Okay, stop.",
+     2
+    ],
+    [
+     "Okay, kita tahu",
+     3
+    ],
+    [
+     "kulit lelaki ni",
+     3
+    ],
+    [
+     "*kasar sikit* daripada",
+     3
+    ],
+    [
+     "kulit perempuan kan?",
+     3
+    ],
+    [
+     "Okay, nampak?",
+     2
+    ],
+    [
+     "Dia jadi *rata* je, nampak?",
+     5
+    ],
+    [
+     "Okay, sebelah ni *tak pakai*.",
+     5
+    ],
+    [
+     "Nampak? Kulit lelaki kan?",
+     4
+    ],
+    [
+     "Sebelah, *pakai*.",
+     2
+    ],
+    [
+     "Dia *tak nampak pelik* pun",
+     5
+    ],
+    [
+     "kalau lelaki pakai.",
+     3
+    ],
+    [
+     "Sebab tu kalau pergi *masjid*,",
+     5
+    ],
+    [
+     "*eloklah pakai*.",
+     2
+    ]
+   ],
+   "xf": 0
+  }
+ ]
+}
