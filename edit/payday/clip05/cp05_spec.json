@@ -1,0 +1,235 @@
+{
+ "xfade": 0.25,
+ "outro_hold": 0.7,
+ "cap_mv": 620,
+ "overlay": "/home/user/media3/design/p05_banner.png",
+ "blocks": [
+  {
+   "in": 4880.53,
+   "out": 4941.72,
+   "frame": {
+    "mode": "push",
+    "crop": [
+     720,
+     1280,
+     0,
+     0
+    ],
+    "zoom_to": 1.03,
+    "ax": 0.5,
+    "ay": 0.15
+   },
+   "captions": [
+    [
+     "Sebenarnya tak payah",
+     3
+    ],
+    [
+     "sampai *3 step*.",
+     3
+    ],
+    [
+     "Serum tu pakai je *malam*, kan?",
+     6
+    ],
+    [
+     "Kalau siang, pakai je",
+     4
+    ],
+    [
+     "*postbiotik* dengan",
+     2
+    ],
+    [
+     "*foundation*.",
+     1
+    ],
+    [
+     "Okay, kalau tak nak pakai ni,",
+     6
+    ],
+    [
+     "*at least* pakai",
+     3
+    ],
+    [
+     "kita punya *foundation*.",
+     3
+    ],
+    [
+     "Okay, settle, *siap*.",
+     3
+    ],
+    [
+     "Okay, nampak?",
+     3
+    ],
+    [
+     "Ya Allah. *Cepatnya*.",
+     3
+    ],
+    [
+     "*Suami kita terkejut*.",
+     3
+    ],
+    [
+     "Okay, nanti.",
+     2
+    ],
+    [
+     "\"Eh, biasa siap lambat,",
+     4
+    ],
+    [
+     "*siap cepat pula*.\"",
+     3
+    ],
+    [
+     "Ha, kan?",
+     2
+    ],
+    [
+     "Biasa dia dah tunggu",
+     4
+    ],
+    [
+     "*berjam-jam* dalam kereta.",
+     4
+    ],
+    [
+     "Ha, ni *kita pula*",
+     4
+    ],
+    [
+     "*tunggu dia* berjam-jam, kan?",
+     5
+    ],
+    [
+     "Ha, macam tu lah, kan?",
+     5
+    ],
+    [
+     "Ha, baru suami kita",
+     4
+    ],
+    [
+     "*tak bising-bising*.",
+     3
+    ],
+    [
+     "Ha, tak, suami kita",
+     4
+    ],
+    [
+     "bising-bising:",
+     2
+    ],
+    [
+     "\"Ya, cepat!\"",
+     2
+    ],
+    [
+     "Ha, dia nak keluar lagi.",
+     5
+    ],
+    [
+     "Ha, ha.",
+     2
+    ],
+    [
+     "Tapi lepas pakai *foundation*,",
+     4
+    ],
+    [
+     "*kejap je. Siap*.",
+     3
+    ],
+    [
+     "Ha, okay, dah siap dah.",
+     5
+    ],
+    [
+     "Ha, kan?",
+     2
+    ],
+    [
+     "Kalau kita tak siap pun,",
+     5
+    ],
+    [
+     "*siap dalam kereta*.",
+     3
+    ],
+    [
+     "Siap dah.",
+     2
+    ],
+    [
+     "Ha, *dalam kereta pun* boleh siap,",
+     6
+    ],
+    [
+     "nampak?",
+     1
+    ],
+    [
+     "Ha, okay.",
+     2
+    ],
+    [
+     "Ha, nampak?",
+     2
+    ],
+    [
+     "Hmm, dia punya *finishing* dia,",
+     5
+    ],
+    [
+     "*MasyaAllah*.",
+     1
+    ],
+    [
+     "Okay?",
+     1
+    ],
+    [
+     "Kita yang tua ni pun",
+     5
+    ],
+    [
+     "takde nak *malu* sangat, kan?",
+     5
+    ],
+    [
+     "Ha, macam tu.",
+     3
+    ],
+    [
+     "Okay?",
+     1
+    ],
+    [
+     "*KS dah 44* tau, kan?",
+     5
+    ],
+    [
+     "Ha, anak pun dah",
+     4
+    ],
+    [
+     "*bujang-bujang* dah semua.",
+     4
+    ],
+    [
+     "*Menantu je belum*.",
+     3
+    ],
+    [
+     "Ha, ha, ha.",
+     3
+    ]
+   ],
+   "xf": 0
+  }
+ ]
+}
