@@ -1,0 +1,6 @@
+{
+  "style": 4,
+  "inputs": ["work/raw/talking.mp4"],
+  "hook": ["foundation", "rawat jeragat"],
+  "remove": []
+}

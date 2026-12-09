@@ -1,3 +1,17 @@
+# Claude Video
+
+## Editing Style Framework (short-form 9:16)
+Five editing styles analysed from the reference videos in Drive
+(`Claude Video (Editing Framework)/Editing Style Framework Reference`). Full analysis, specs and the
+"upload raw video, pick a style" workflow: **[STYLES.md](STYLES.md)**.
+
+- Presets: `styles/style1.json` to `styles/style5.json`
+- Renderer: `scripts/style_edit.py` (`analyze` transcribes; `render` produces the styled video)
+- Job examples: `jobs/contoh_style{1..5}.json`
+- Fonts: `assets/fonts` (Poppins, Pacifico; SIL Open Font License)
+
+---
+
 # Podcast multicam edit – Zafesha Simply (Host Najwa × KS)
 
 ## Final combined video (Part 1 + Part 2)

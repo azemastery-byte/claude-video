@@ -1,0 +1,9 @@
+{
+  "style": 3,
+  "inputs": ["work/raw/talking.mp4"],
+  "music": "work/raw/music.mp3",
+  "headline": "POSTBIOTIC HARGA KAW KAW",
+  "broll": [{"src": "work/raw/broll1.mp4", "in": 0.5}, {"src": "work/raw/broll2.mp4", "in": 0.5}],
+  "fix": {"kau": "kaw"},
+  "remove": []
+}

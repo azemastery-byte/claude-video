@@ -1,0 +1,131 @@
+{
+  "id": 5,
+  "name": "Feature Checklist + Light Leak",
+  "type": "broll",
+  "summary": "Montaj B-roll produk ~12s, muzik sahaja. Blok checklist ✅ di atas yang hilang dengan sapuan berus, label pendek setiap shot (kod/warna), teks taip dengan ✨, transisi light-leak putih ke shot CTA terakhir yang ditaip.",
+  "grade": {
+    "contrast": 1.03,
+    "saturation": 1.06,
+    "brightness": 0.02,
+    "sharpen": 0.5
+  },
+  "beats": [
+    {
+      "kind": "checklist",
+      "dur": 3.3,
+      "kenburns": [
+        1.0,
+        1.04
+      ]
+    },
+    {
+      "kind": "labels",
+      "dur_each": 1.7,
+      "kenburns": [
+        1.0,
+        1.03
+      ],
+      "transition": "cut"
+    },
+    {
+      "kind": "feature",
+      "dur": 1.7,
+      "kenburns": [
+        1.0,
+        1.03
+      ],
+      "transition": "cut"
+    },
+    {
+      "kind": "cta",
+      "dur": 3.2,
+      "kenburns": [
+        1.0,
+        1.05
+      ],
+      "transition": "flash"
+    }
+  ],
+  "checklist": {
+    "font": "Poppins-Bold.ttf",
+    "size": 64,
+    "color": "#FFFFFF",
+    "prefix": "✅ ",
+    "stroke": 0,
+    "shadow": [
+      0,
+      3,
+      8,
+      0.75
+    ],
+    "y": 0.155,
+    "line_gap": -0.12,
+    "anim": "fade",
+    "out": "brush"
+  },
+  "labels": {
+    "lines": [
+      {
+        "font": "Poppins-Bold.ttf",
+        "size": 58,
+        "color": "#FFFFFF"
+      },
+      {
+        "font": "Poppins-SemiBold.ttf",
+        "size": 54,
+        "color": "#FFFFFF"
+      }
+    ],
+    "stroke": 0,
+    "shadow": [
+      0,
+      3,
+      8,
+      0.75
+    ],
+    "y": 0.125,
+    "line_gap": -0.1,
+    "anim": "cut"
+  },
+  "feature": {
+    "font": "Poppins-Bold.ttf",
+    "size": 54,
+    "color": "#FFFFFF",
+    "prefix": "✨ ",
+    "stroke": 0,
+    "shadow": [
+      0,
+      3,
+      8,
+      0.75
+    ],
+    "x": 0.22,
+    "y": 0.135,
+    "line_gap": -0.12,
+    "anim": "type",
+    "type_dur": 0.8
+  },
+  "cta": {
+    "font": "Poppins-Bold.ttf",
+    "size": 66,
+    "upper": true,
+    "color": "#FFFFFF",
+    "stroke": 0,
+    "shadow": [
+      0,
+      3,
+      8,
+      0.75
+    ],
+    "y": 0.31,
+    "line_gap": -0.12,
+    "anim": "type",
+    "type_dur": 1.0,
+    "delay": 0.2
+  },
+  "audio": {
+    "music_db": 0,
+    "lufs": -14,
+    "orig_db": -18
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": 4,
+  "name": "Natural UGC Hook",
+  "type": "talking",
+  "summary": "Gaya UGC/review natural, hampir tanpa edit: buang jeda panjang sahaja, teks hook statik 2 baris (putih + kuning) sepanjang video, satu transisi zoom-blur cermin di tengah, tiada muzik.",
+  "grade": {"contrast": 1.0, "saturation": 1.02, "brightness": 0.0, "sharpen": 0.3},
+  "cuts": {"pad_pre": 0.1, "pad_post": 0.2, "max_pause": 0.7, "keep_pause": 0.3},
+  "punch": [1.0],
+  "transition": {"type": "zoom_mirror", "count": 1},
+  "hook": {
+    "lines": [
+      {"font": "Poppins-SemiBold.ttf", "size": 56, "color": "#FFFFFF"},
+      {"font": "Poppins-Bold.ttf", "size": 66, "color": "#EBC94B"}
+    ],
+    "stroke": 0, "shadow": [0, 3, 10, 0.8], "y": 0.715, "line_gap": -0.12
+  },
+  "audio": {"denoise": true, "comp": "light", "music_db": null, "lufs": -14}
+}

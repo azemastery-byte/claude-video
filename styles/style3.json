@@ -1,0 +1,19 @@
+{
+  "id": 3,
+  "name": "Headline + Subtitle + B-roll",
+  "type": "talking",
+  "summary": "Talking-head laju dengan jump cut rapat, headline tetap di atas sepanjang video, subtitle kecil 2-3 perkataan (perkataan aktif kuning), cutaway B-roll produk di bahagian tengah, audio kuat dan padat dengan muzik.",
+  "grade": {"contrast": 1.06, "saturation": 1.12, "brightness": 0.015, "sharpen": 0.6},
+  "cuts": {"pad_pre": 0.05, "pad_post": 0.1, "max_pause": 0.3, "keep_pause": 0.12},
+  "punch": [1.0, 1.12],
+  "transition": null,
+  "headline": {"font": "Poppins-Black.ttf", "size": 60, "upper": true, "color": "#FFFFFF", "stroke": 0, "shadow": [0, 4, 6, 0.8], "y": 0.085},
+  "captions": {
+    "font": "Poppins-Bold.ttf", "size": 42, "upper": true,
+    "color": "#FFFFFF", "active": "#F2CF4A",
+    "stroke": 2, "stroke_color": "#1A1A1A", "shadow": [0, 3, 6, 0.7],
+    "y": 0.72, "max_words": 3, "max_chars": 24, "max_lines": 1, "line_gap": 0.0
+  },
+  "broll": {"coverage": 0.25, "shot": 2.6, "start_frac": 0.42, "kenburns": [1.0, 1.08]},
+  "audio": {"denoise": true, "comp": "heavy", "music_db": -10, "lufs": -9}
+}

@@ -1,0 +1,17 @@
+{
+  "id": 1,
+  "name": "Karaoke Bold",
+  "type": "talking",
+  "summary": "Talking-head satu take, kapsyen besar UPPERCASE 2 baris tengah-bawah, perkataan aktif warna cyan, muzik latar perlahan.",
+  "grade": {"contrast": 1.04, "saturation": 1.08, "brightness": 0.01, "sharpen": 0.5},
+  "cuts": {"pad_pre": 0.08, "pad_post": 0.15, "max_pause": 0.6, "keep_pause": 0.25},
+  "punch": [1.0],
+  "transition": null,
+  "captions": {
+    "font": "Poppins-ExtraBold.ttf", "size": 78, "upper": true,
+    "color": "#FFFFFF", "active": "#1AE7EA",
+    "stroke": 7, "stroke_color": "#000000", "shadow": [0, 6, 14, 0.55],
+    "y": 0.745, "max_words": 4, "max_chars": 14, "max_lines": 2, "line_gap": 0.02
+  },
+  "audio": {"denoise": true, "comp": "medium", "music_db": -9, "lufs": -14}
+}

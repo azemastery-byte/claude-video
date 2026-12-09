@@ -1,0 +1,7 @@
+{
+  "style": 1,
+  "inputs": ["work/raw/talking.mp4"],
+  "music": "work/raw/music.mp3",
+  "fix": {"jeraga": "jeragat", "zafisha": "Zafesha"},
+  "remove": []
+}

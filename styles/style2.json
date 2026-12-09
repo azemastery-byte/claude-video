@@ -1,0 +1,145 @@
+{
+  "id": 2,
+  "name": "Product Promo Pop",
+  "type": "broll",
+  "summary": "Montaj B-roll produk 12-15s tanpa suara, muzik sahaja. Tajuk sticker gradient pink pop-in, tagline skrip cyan, checklist muncul satu-satu dengan emoji, CTA huruf terbang. Transisi whip-blur dan circle reveal.",
+  "grade": {
+    "contrast": 1.05,
+    "saturation": 1.1,
+    "brightness": 0.02,
+    "sharpen": 0.6
+  },
+  "beats": [
+    {
+      "kind": "intro",
+      "dur": 1.0,
+      "kenburns": [
+        1.25,
+        1.0
+      ]
+    },
+    {
+      "kind": "title",
+      "dur": 3.0,
+      "kenburns": [
+        1.0,
+        1.06
+      ],
+      "transition": "whip"
+    },
+    {
+      "kind": "checklist",
+      "dur": 5.0,
+      "kenburns": [
+        1.0,
+        1.05
+      ],
+      "transition": "whip"
+    },
+    {
+      "kind": "cta",
+      "dur": 4.5,
+      "kenburns": [
+        1.0,
+        1.04
+      ],
+      "transition": "circle"
+    }
+  ],
+  "title": {
+    "font": "Poppins-Black.ttf",
+    "size": 118,
+    "upper": true,
+    "gradient": [
+      "#FFB3D6",
+      "#FFFFFF"
+    ],
+    "stroke": 9,
+    "stroke_color": "#111111",
+    "shadow": [
+      0,
+      6,
+      10,
+      0.5
+    ],
+    "y": 0.12,
+    "anim": "pop"
+  },
+  "subtitle": {
+    "font": "Pacifico-Regular.ttf",
+    "size": 130,
+    "color": "#8BE0FF",
+    "stroke": 4,
+    "stroke_color": "#FFFFFF",
+    "shadow": [
+      0,
+      4,
+      8,
+      0.35
+    ],
+    "y": 0.225,
+    "anim": "pop",
+    "delay": 1.0
+  },
+  "checklist": {
+    "font": "Poppins-Bold.ttf",
+    "size": 66,
+    "color": "#FFFFFF",
+    "suffix": " ✅",
+    "stroke": 0,
+    "shadow": [
+      0,
+      3,
+      8,
+      0.75
+    ],
+    "slots": [
+      [
+        0.3,
+        0.19
+      ],
+      [
+        0.32,
+        0.32
+      ],
+      [
+        0.42,
+        0.5
+      ],
+      [
+        0.38,
+        0.66
+      ],
+      [
+        0.4,
+        0.8
+      ]
+    ],
+    "first_delay": 0.0,
+    "step": 1.25,
+    "anim": "pop"
+  },
+  "cta": {
+    "font": "Poppins-Black.ttf",
+    "size": 74,
+    "upper": true,
+    "color": "#FFFFFF",
+    "stroke": 8,
+    "stroke_color": "#111111",
+    "shadow": [
+      0,
+      0,
+      18,
+      0.9
+    ],
+    "shadow_color": "#FF5FA8",
+    "y": 0.72,
+    "anim": "fly",
+    "delay": 0.8
+  },
+  "audio": {
+    "music_db": 0,
+    "lufs": -14,
+    "orig_db": -18
+  }
+}

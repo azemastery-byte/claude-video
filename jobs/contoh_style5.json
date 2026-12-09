@@ -1,0 +1,10 @@
+{
+  "style": 5,
+  "inputs": ["work/raw/broll_jar.mp4", "work/raw/broll_packshot.mp4"],
+  "music": "work/raw/music.mp3",
+  "shots": [{"src": 0, "in": 0.3}, {"src": 0, "in": 3.6}, {"src": 0, "in": 5.3}, {"src": 0, "in": 7.0}, {"src": 1, "in": 0.3}],
+  "checklist": ["jeragat pudar", "cerahkan kulit", "kecutkan jerawat", "spf 25"],
+  "labels": ["KOD 01\ncerah / kuning langsat", "KOD 02\nsawo matang / tan skin"],
+  "feature": "tekstur ringan\n& tak bercapuk",
+  "cta": "DAPATKAN DALAM\nBEG KUNING"
+}
