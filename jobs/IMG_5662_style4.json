@@ -1,0 +1,8 @@
+{
+  "style": 4,
+  "inputs": ["work/raw/IMG_5662.MOV"],
+  "words": "work/IMG_5662.edited.json",
+  "hook": ["set advance jeragat", "jeragat berkurangan"],
+  "override": {"hook": {"y": 0.80}},
+  "output": "output/IMG_5662 - Style 4.mp4"
+}
