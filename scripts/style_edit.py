@@ -236,6 +236,18 @@ def plan_talking_cuts(words, dur, cuts, remove=()):
     return out, kept
 
 
+def merge_fragments(words):
+    """Join Whisper pieces like 'besar' + '-besar' or '12' + '.12' into one caption word."""
+    out = []
+    for w in words:
+        t = w["w"]
+        if out and (t.startswith("-") or (t.startswith(".") and t[1:2].isdigit())):
+            out[-1] = {"s": out[-1]["s"], "e": w["e"], "w": out[-1]["w"].rstrip(",.") + t}
+        else:
+            out.append(dict(w))
+    return out
+
+
 def map_words(kept, segs):
     """Map source word times onto the output timeline."""
     out, t0 = [], 0.0
@@ -729,7 +741,7 @@ def build_talking(preset, job, tmp):
     for w in words:
         w["w"] = fixes.get(clean_word(w["w"]).lower(), w["w"])
     segs, kept = plan_talking_cuts(words, dur, preset["cuts"], job.get("remove", []))
-    out_words = map_words(kept, segs)
+    out_words = merge_fragments(map_words(kept, segs))
     crop_x = job.get("crop_x", 0.5)
 
     # video shots: one per segment, alternate punch-in on jump cuts

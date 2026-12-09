@@ -1,0 +1,8 @@
+{
+  "style": 1,
+  "inputs": ["work/raw/IMG_5662.MOV"],
+  "words": "work/IMG_5662.edited.json",
+  "remove": [],
+  "override": {"captions": {"y": 0.81}},
+  "output": "output/IMG_5662 - Style 1.mp4"
+}
