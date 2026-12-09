@@ -242,10 +242,33 @@ def merge_fragments(words):
     for w in words:
         t = w["w"]
         if out and (t.startswith("-") or (t.startswith(".") and t[1:2].isdigit())):
-            out[-1] = {"s": out[-1]["s"], "e": w["e"], "w": out[-1]["w"].rstrip(",.") + t}
+            out[-1] = dict(out[-1], e=w["e"], w=out[-1]["w"].rstrip(",.") + t)
         else:
             out.append(dict(w))
     return out
+
+
+def snap_quiet(audio, t, win=0.09, sr=SR):
+    """Move a cut point to the quietest 10 ms within +/- win seconds."""
+    a0 = max(0, int((t - win) * sr)); a1 = min(len(audio), int((t + win) * sr))
+    if a1 - a0 < int(0.02 * sr):
+        return t
+    x = audio[a0:a1].mean(1) ** 2
+    n = int(0.01 * sr)
+    e = np.convolve(x, np.ones(n) / n, mode="same")
+    return (a0 + int(np.argmin(e))) / sr
+
+
+def plan_explicit(words, segments, audio, dur):
+    """Job-defined source ranges [[a, b], ...] (in order) -> segs + the words inside them."""
+    segs, kept = [], []
+    for a, b in segments:
+        a = q(max(0.0, snap_quiet(audio, a))); b = q(min(dur, snap_quiet(audio, b)))
+        n = int(round((b - a) * FPS))
+        if n >= 3:
+            segs.append((a, n))
+            kept += [w for w in words if a <= (w["s"] + w["e"]) / 2 <= b]
+    return segs, kept
 
 
 def map_words(kept, segs):
@@ -254,12 +277,15 @@ def map_words(kept, segs):
     bounds = []
     for a, n in segs:
         bounds.append((a, a + n / FPS, t0)); t0 += n / FPS
+    last_seg = None
     for w in kept:
         mid = (w["s"] + w["e"]) / 2
-        for a, b, o in bounds:
+        for k, (a, b, o) in enumerate(bounds):
             if a - 0.05 <= mid <= b + 0.05:
                 s = o + max(0.0, w["s"] - a); e = o + min(b - a, w["e"] - a)
-                out.append({"s": s, "e": max(e, s + 0.05), "w": w["w"]})
+                # a caption page never spans a cut: flag the first word after one
+                out.append({"s": s, "e": max(e, s + 0.05), "w": w["w"], "brk": last_seg is not None and k != last_seg})
+                last_seg = k
                 break
     return out
 
@@ -538,7 +564,8 @@ class Karaoke(Element):
 
     def _paginate(self, words):
         c = self.cfg
-        words = [dict(w, w=clean_word(w["w"])) for w in words if clean_word(w["w"])]
+        words = [dict(w, w=clean_word(w["w"]), end=w["w"].rstrip().endswith((".", "?", "!")))
+                 for w in words if clean_word(w["w"])]
         pages, cur = [], []
 
         def lines_of(ws):
@@ -555,6 +582,7 @@ class Karaoke(Element):
         for w in words:
             if cur:
                 brk = (len(cur) >= c["max_words"] or w["s"] - cur[-1]["e"] > 0.45
+                       or w.get("brk") or cur[-1].get("end")
                        or len(lines_of(cur + [w])) > c["max_lines"])
                 if brk:
                     pages.append(cur); cur = []
@@ -566,6 +594,8 @@ class Karaoke(Element):
             t0 = p[0]["s"]
             nxt = pages[i + 1][0]["s"] if i + 1 < len(pages) else p[-1]["e"] + 0.4
             t1 = nxt if nxt - p[-1]["e"] < 0.7 else p[-1]["e"] + 0.3
+            if i + 1 < len(pages) and pages[i + 1][0].get("brk"):
+                t1 = min(nxt, max(p[-1]["e"] + 0.05, nxt - 0.0))
             out.append({"t0": t0, "t1": t1, "words": p, "lines": lines_of(p)})
         return out
 
@@ -740,7 +770,11 @@ def build_talking(preset, job, tmp):
     fixes = job.get("fix", {})
     for w in words:
         w["w"] = fixes.get(clean_word(w["w"]).lower(), w["w"])
-    segs, kept = plan_talking_cuts(words, dur, preset["cuts"], job.get("remove", []))
+    src_audio = read_audio(src)
+    if job.get("segments"):
+        segs, kept = plan_explicit(words, job["segments"], src_audio, dur)
+    else:
+        segs, kept = plan_talking_cuts(words, dur, preset["cuts"], job.get("remove", []))
     out_words = merge_fragments(map_words(kept, segs))
     crop_x = job.get("crop_x", 0.5)
 
@@ -777,7 +811,7 @@ def build_talking(preset, job, tmp):
         elements.append(Karaoke(preset["captions"], out_words))
 
     # audio: same frame-quantised segments
-    voice = cut_audio(read_audio(src), segs)
+    voice = cut_audio(src_audio, segs)
     vw = tmp / "voice.wav"; write_wav(vw, voice)
     out_dur = sum(n for _, n in segs) / FPS
     aw = tmp / "audio.wav"
